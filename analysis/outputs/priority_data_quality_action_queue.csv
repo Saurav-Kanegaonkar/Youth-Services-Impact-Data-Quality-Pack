@@ -1,0 +1,6 @@
+source_system,records,records_needing_review,duplicate_key_records,missing_required_field_records,incomplete_eligibility_records,review_rate,recommended_action
+volunteer_form,263,72,14,36,41,0.274,Standardize export columns and block blank guardian consent values before monthly reporting.
+partner_portal,754,198,20,117,134,0.263,Run duplicate-group review before publishing program reach totals.
+legacy_access,225,59,1,31,40,0.262,Replace manual eligibility flags with a documented lookup table and owner review queue.
+donor_fulfillment_export,128,29,5,15,17,0.227,Create a source freshness check for late arriving fulfillment records.
+staff_spreadsheet,480,107,18,49,73,0.223,Add partner ID validation to intake uploads before service matching.

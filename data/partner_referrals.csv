@@ -1,0 +1,1151 @@
+referral_id,partner_id,county,service_area,requested_program,referral_month,estimated_youth_referred,status
+REF00001,P011,San Bernardino,High Desert,Birthday Bags,2025-10,2,accepted
+REF00002,P061,San Bernardino,High Desert,Holiday Assistance,2025-07,22,accepted
+REF00003,P028,San Bernardino,High Desert,Birthday Bags,2025-03,20,accepted
+REF00004,P033,San Bernardino,Riverside Metro,Birthday Bags,2025-08,4,submitted
+REF00005,P072,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-06,19,declined
+REF00006,P039,Riverside,High Desert,School Clothing,2025-02,16,accepted
+REF00007,P008,San Bernardino,Coachella Valley,Birthday Bags,2025-05,1,accepted
+REF00008,P002,San Bernardino,High Desert,School Clothing,2025-04,25,submitted
+REF00009,P061,San Bernardino,High Desert,Holiday Assistance,2025-09,20,accepted
+REF00010,P031,San Bernardino,Coachella Valley,Emergency Essentials,2025-10,20,accepted
+REF00011,P063,Riverside,Riverside Metro,Birthday Bags,2025-01,15,accepted
+REF00012,P036,Riverside,Moreno Valley,Emergency Essentials,2025-10,26,accepted
+REF00013,P021,San Bernardino,Moreno Valley,Emergency Essentials,2025-07,11,accepted
+REF00014,P007,San Bernardino,Moreno Valley,School Clothing,2025-09,17,accepted
+REF00015,P019,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-04,12,accepted
+REF00016,P072,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-12,24,needs_followup
+REF00017,P041,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-01,21,accepted
+REF00018,P070,Riverside,San Bernardino Metro,Holiday Assistance,2025-08,25,accepted
+REF00019,P022,San Bernardino,High Desert,Holiday Assistance,2025-09,12,accepted
+REF00020,P028,San Bernardino,High Desert,Emergency Essentials,2025-06,6,accepted
+REF00021,P042,San Bernardino,Coachella Valley,Holiday Assistance,2025-07,26,accepted
+REF00022,P031,San Bernardino,Coachella Valley,Holiday Assistance,2025-11,19,needs_followup
+REF00023,P070,Riverside,San Bernardino Metro,Youth Enrichment,2025-01,18,accepted
+REF00024,P021,San Bernardino,Moreno Valley,Birthday Bags,2025-05,15,accepted
+REF00025,P065,San Bernardino,Riverside Metro,Birthday Bags,2025-10,3,accepted
+REF00026,P019,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-03,22,accepted
+REF00027,P034,Riverside,Moreno Valley,Youth Enrichment,2025-07,9,submitted
+REF00028,P068,Riverside,High Desert,School Clothing,2025-03,9,needs_followup
+REF00029,P025,Riverside,San Bernardino Metro,Holiday Assistance,2025-09,16,accepted
+REF00030,P051,San Bernardino,Riverside Metro,Emergency Essentials,2025-09,11,accepted
+REF00031,P067,San Bernardino,High Desert,Holiday Assistance,2025-07,10,submitted
+REF00032,P007,San Bernardino,Moreno Valley,Birthday Bags,2025-12,7,accepted
+REF00033,P035,San Bernardino,Riverside Metro,School Clothing,2025-11,15,submitted
+REF00034,P052,San Bernardino,Moreno Valley,Emergency Essentials,2025-01,12,submitted
+REF00035,P008,San Bernardino,Coachella Valley,Holiday Assistance,2025-01,15,declined
+REF00036,P061,San Bernardino,High Desert,Holiday Assistance,2025-06,8,needs_followup
+REF00037,P040,Riverside,Victor Valley,Birthday Bags,2025-10,27,accepted
+REF00038,P038,Riverside,Riverside Metro,Youth Enrichment,2025-01,4,accepted
+REF00039,P052,San Bernardino,Moreno Valley,Holiday Assistance,2025-08,16,accepted
+REF00040,P028,San Bernardino,High Desert,Birthday Bags,2025-04,24,submitted
+REF00041,P037,San Bernardino,High Desert,Holiday Assistance,2025-02,14,accepted
+REF00042,P031,San Bernardino,Coachella Valley,Youth Enrichment,2025-11,11,accepted
+REF00043,P021,San Bernardino,Moreno Valley,Birthday Bags,2025-09,19,accepted
+REF00044,P063,Riverside,Riverside Metro,Emergency Essentials,2025-07,9,accepted
+REF00045,P064,San Bernardino,San Bernardino Metro,School Clothing,2025-06,11,accepted
+REF00046,P036,Riverside,Moreno Valley,Holiday Assistance,2025-06,2,accepted
+REF00047,P047,Riverside,Riverside Metro,Holiday Assistance,2025-05,1,accepted
+REF00048,P060,San Bernardino,Coachella Valley,Birthday Bags,2025-10,23,needs_followup
+REF00049,P039,Riverside,High Desert,Birthday Bags,2025-04,21,accepted
+REF00050,P052,San Bernardino,Moreno Valley,Emergency Essentials,2025-11,1,submitted
+REF00051,P020,San Bernardino,High Desert,Holiday Assistance,2025-03,3,accepted
+REF00052,P045,Riverside,Riverside Metro,School Clothing,2025-02,10,accepted
+REF00053,P040,Riverside,Victor Valley,Birthday Bags,2025-08,24,accepted
+REF00054,P038,Riverside,Riverside Metro,Holiday Assistance,2025-09,16,submitted
+REF00055,P068,Riverside,High Desert,School Clothing,2025-01,21,accepted
+REF00056,P047,Riverside,Riverside Metro,Holiday Assistance,2025-03,12,accepted
+REF00057,P047,Riverside,Riverside Metro,School Clothing,2025-07,5,accepted
+REF00058,P002,San Bernardino,High Desert,Holiday Assistance,2025-12,6,submitted
+REF00059,P023,San Bernardino,High Desert,Holiday Assistance,2025-08,9,accepted
+REF00060,P069,Riverside,High Desert,Youth Enrichment,2025-02,25,accepted
+REF00061,P004,San Bernardino,Moreno Valley,Holiday Assistance,2025-11,19,needs_followup
+REF00062,P028,San Bernardino,High Desert,Holiday Assistance,2025-12,26,accepted
+REF00063,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-04,27,accepted
+REF00064,P013,Riverside,Coachella Valley,Holiday Assistance,2025-09,9,accepted
+REF00065,P007,San Bernardino,Moreno Valley,Emergency Essentials,2025-07,1,declined
+REF00066,P038,Riverside,Riverside Metro,Birthday Bags,2025-09,16,accepted
+REF00067,P012,San Bernardino,Victor Valley,School Clothing,2025-12,8,accepted
+REF00068,P032,Riverside,Riverside Metro,Holiday Assistance,2025-02,10,submitted
+REF00069,P052,San Bernardino,Moreno Valley,School Clothing,2025-07,21,submitted
+REF00070,P056,Riverside,Coachella Valley,Youth Enrichment,2025-09,8,accepted
+REF00071,P013,Riverside,Coachella Valley,School Clothing,2025-05,11,accepted
+REF00072,P030,Riverside,Riverside Metro,Birthday Bags,2025-06,3,accepted
+REF00073,P064,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-03,15,accepted
+REF00074,P024,San Bernardino,Moreno Valley,School Clothing,2025-09,21,submitted
+REF00075,P005,Riverside,San Bernardino Metro,Emergency Essentials,2025-07,12,submitted
+REF00076,P013,Riverside,Coachella Valley,Birthday Bags,2025-06,14,accepted
+REF00077,P023,San Bernardino,High Desert,Holiday Assistance,2025-12,2,accepted
+REF00078,P053,San Bernardino,Riverside Metro,Holiday Assistance,2025-07,2,declined
+REF00079,P056,Riverside,Coachella Valley,School Clothing,2025-11,4,accepted
+REF00080,P028,San Bernardino,High Desert,School Clothing,2025-10,6,needs_followup
+REF00081,P063,Riverside,Riverside Metro,Emergency Essentials,2025-02,15,needs_followup
+REF00082,P007,San Bernardino,Moreno Valley,School Clothing,2025-10,5,accepted
+REF00083,P003,San Bernardino,Moreno Valley,Holiday Assistance,2025-02,21,accepted
+REF00084,P025,Riverside,San Bernardino Metro,Emergency Essentials,2025-04,27,submitted
+REF00085,P008,San Bernardino,Coachella Valley,Emergency Essentials,2025-04,2,submitted
+REF00086,P006,San Bernardino,Coachella Valley,Birthday Bags,2025-03,20,accepted
+REF00087,P023,San Bernardino,High Desert,Holiday Assistance,2025-11,16,accepted
+REF00088,P035,San Bernardino,Riverside Metro,Birthday Bags,2025-11,5,declined
+REF00089,P005,Riverside,San Bernardino Metro,Emergency Essentials,2025-06,5,accepted
+REF00090,P019,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-02,9,needs_followup
+REF00091,P049,San Bernardino,Coachella Valley,Holiday Assistance,2025-10,14,needs_followup
+REF00092,P049,San Bernardino,Coachella Valley,School Clothing,2025-11,4,submitted
+REF00093,P056,Riverside,Coachella Valley,Birthday Bags,2025-10,25,submitted
+REF00094,P014,Riverside,Coachella Valley,School Clothing,2025-10,16,accepted
+REF00095,P033,San Bernardino,Riverside Metro,Youth Enrichment,2025-10,4,accepted
+REF00096,P066,Riverside,Moreno Valley,Emergency Essentials,2025-02,27,accepted
+REF00097,P054,San Bernardino,Moreno Valley,Youth Enrichment,2025-02,16,needs_followup
+REF00098,P008,San Bernardino,Coachella Valley,Emergency Essentials,2025-04,3,declined
+REF00099,P054,San Bernardino,Moreno Valley,Birthday Bags,2025-11,5,needs_followup
+REF00100,P042,San Bernardino,Coachella Valley,Birthday Bags,2025-09,10,accepted
+REF00101,P012,San Bernardino,Victor Valley,Birthday Bags,2025-08,21,accepted
+REF00102,P032,Riverside,Riverside Metro,Birthday Bags,2025-12,1,needs_followup
+REF00103,P070,Riverside,San Bernardino Metro,Holiday Assistance,2025-06,20,needs_followup
+REF00104,P027,Riverside,Riverside Metro,Holiday Assistance,2025-05,7,accepted
+REF00105,P042,San Bernardino,Coachella Valley,Emergency Essentials,2025-01,2,accepted
+REF00106,P032,Riverside,Riverside Metro,School Clothing,2025-11,19,accepted
+REF00107,P058,Riverside,High Desert,Birthday Bags,2025-10,3,accepted
+REF00108,P064,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-01,7,needs_followup
+REF00109,P026,San Bernardino,Moreno Valley,Holiday Assistance,2025-10,11,accepted
+REF00110,P019,San Bernardino,San Bernardino Metro,Birthday Bags,2025-10,7,accepted
+REF00111,P049,San Bernardino,Coachella Valley,Holiday Assistance,2025-05,8,accepted
+REF00112,P058,Riverside,High Desert,Youth Enrichment,2025-02,24,submitted
+REF00113,P012,San Bernardino,Victor Valley,Holiday Assistance,2025-04,9,accepted
+REF00114,P024,San Bernardino,Moreno Valley,School Clothing,2025-08,21,accepted
+REF00115,P054,San Bernardino,Moreno Valley,Holiday Assistance,2025-10,20,accepted
+REF00116,P010,San Bernardino,Victor Valley,Youth Enrichment,2025-01,2,submitted
+REF00117,P057,San Bernardino,High Desert,Emergency Essentials,2025-02,26,needs_followup
+REF00118,P013,Riverside,Coachella Valley,Youth Enrichment,2025-11,5,accepted
+REF00119,P069,Riverside,High Desert,Birthday Bags,2025-04,27,needs_followup
+REF00120,P023,San Bernardino,High Desert,Holiday Assistance,2025-05,2,submitted
+REF00121,P063,Riverside,Riverside Metro,School Clothing,2025-09,22,accepted
+REF00122,P043,Riverside,Moreno Valley,School Clothing,2025-11,21,accepted
+REF00123,P047,Riverside,Riverside Metro,Youth Enrichment,2025-06,15,accepted
+REF00124,P017,Riverside,Riverside Metro,Holiday Assistance,2025-06,15,accepted
+REF00125,P045,Riverside,Riverside Metro,Youth Enrichment,2025-08,1,accepted
+REF00126,P015,San Bernardino,High Desert,Holiday Assistance,2025-01,3,accepted
+REF00127,P013,Riverside,Coachella Valley,Birthday Bags,2025-02,2,accepted
+REF00128,P023,San Bernardino,High Desert,Holiday Assistance,2025-01,12,accepted
+REF00129,P028,San Bernardino,High Desert,School Clothing,2025-08,16,accepted
+REF00130,P006,San Bernardino,Coachella Valley,Holiday Assistance,2025-05,1,accepted
+REF00131,P069,Riverside,High Desert,Birthday Bags,2025-11,23,accepted
+REF00132,P049,San Bernardino,Coachella Valley,School Clothing,2025-04,10,accepted
+REF00133,P029,Riverside,San Bernardino Metro,Birthday Bags,2025-06,6,accepted
+REF00134,P043,Riverside,Moreno Valley,School Clothing,2025-10,13,accepted
+REF00135,P067,San Bernardino,High Desert,Birthday Bags,2025-01,21,accepted
+REF00136,P065,San Bernardino,Riverside Metro,School Clothing,2025-07,21,accepted
+REF00137,P047,Riverside,Riverside Metro,School Clothing,2025-12,24,accepted
+REF00138,P030,Riverside,Riverside Metro,Holiday Assistance,2025-07,14,accepted
+REF00139,P014,Riverside,Coachella Valley,Emergency Essentials,2025-09,2,accepted
+REF00140,P067,San Bernardino,High Desert,Youth Enrichment,2025-01,8,submitted
+REF00141,P013,Riverside,Coachella Valley,Holiday Assistance,2025-07,27,accepted
+REF00142,P056,Riverside,Coachella Valley,School Clothing,2025-10,19,accepted
+REF00143,P008,San Bernardino,Coachella Valley,School Clothing,2025-11,2,needs_followup
+REF00144,P038,Riverside,Riverside Metro,Youth Enrichment,2025-08,21,accepted
+REF00145,P031,San Bernardino,Coachella Valley,School Clothing,2025-02,7,needs_followup
+REF00146,P063,Riverside,Riverside Metro,Holiday Assistance,2025-04,15,accepted
+REF00147,P010,San Bernardino,Victor Valley,Holiday Assistance,2025-09,26,accepted
+REF00148,P058,Riverside,High Desert,School Clothing,2025-06,15,accepted
+REF00149,P056,Riverside,Coachella Valley,Holiday Assistance,2025-11,17,accepted
+REF00150,P005,Riverside,San Bernardino Metro,Birthday Bags,2025-12,14,needs_followup
+REF00151,P025,Riverside,San Bernardino Metro,Youth Enrichment,2025-04,1,accepted
+REF00152,P060,San Bernardino,Coachella Valley,Holiday Assistance,2025-04,17,accepted
+REF00153,P059,Riverside,Riverside Metro,Emergency Essentials,2025-05,15,accepted
+REF00154,P054,San Bernardino,Moreno Valley,Holiday Assistance,2025-06,1,needs_followup
+REF00155,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-07,27,accepted
+REF00156,P041,San Bernardino,San Bernardino Metro,School Clothing,2025-05,3,accepted
+REF00157,P029,Riverside,San Bernardino Metro,Holiday Assistance,2025-08,12,accepted
+REF00158,P044,Riverside,Victor Valley,Youth Enrichment,2025-08,21,submitted
+REF00159,P054,San Bernardino,Moreno Valley,Holiday Assistance,2025-02,24,accepted
+REF00160,P047,Riverside,Riverside Metro,Holiday Assistance,2025-10,10,submitted
+REF00161,P018,San Bernardino,High Desert,Holiday Assistance,2025-07,8,accepted
+REF00162,P034,Riverside,Moreno Valley,School Clothing,2025-12,1,accepted
+REF00163,P032,Riverside,Riverside Metro,School Clothing,2025-07,25,submitted
+REF00164,P030,Riverside,Riverside Metro,Holiday Assistance,2025-10,2,accepted
+REF00165,P043,Riverside,Moreno Valley,Emergency Essentials,2025-01,16,accepted
+REF00166,P010,San Bernardino,Victor Valley,Holiday Assistance,2025-07,26,submitted
+REF00167,P019,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-12,4,accepted
+REF00168,P004,San Bernardino,Moreno Valley,School Clothing,2025-02,2,accepted
+REF00169,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-07,2,accepted
+REF00170,P056,Riverside,Coachella Valley,Holiday Assistance,2025-04,18,accepted
+REF00171,P052,San Bernardino,Moreno Valley,Holiday Assistance,2025-04,27,needs_followup
+REF00172,P016,Riverside,Riverside Metro,Holiday Assistance,2025-08,16,submitted
+REF00173,P027,Riverside,Riverside Metro,Holiday Assistance,2025-05,2,needs_followup
+REF00174,P043,Riverside,Moreno Valley,School Clothing,2025-11,6,accepted
+REF00175,P050,San Bernardino,San Bernardino Metro,School Clothing,2025-03,7,accepted
+REF00176,P005,Riverside,San Bernardino Metro,Emergency Essentials,2025-08,27,needs_followup
+REF00177,P071,Riverside,San Bernardino Metro,Birthday Bags,2025-02,22,needs_followup
+REF00178,P040,Riverside,Victor Valley,Holiday Assistance,2025-10,3,accepted
+REF00179,P012,San Bernardino,Victor Valley,Emergency Essentials,2025-04,21,declined
+REF00180,P019,San Bernardino,San Bernardino Metro,Birthday Bags,2025-11,15,accepted
+REF00181,P061,San Bernardino,High Desert,Holiday Assistance,2025-11,21,submitted
+REF00182,P059,Riverside,Riverside Metro,School Clothing,2025-03,21,accepted
+REF00183,P008,San Bernardino,Coachella Valley,Emergency Essentials,2025-10,4,accepted
+REF00184,P031,San Bernardino,Coachella Valley,Emergency Essentials,2025-11,18,submitted
+REF00185,P020,San Bernardino,High Desert,School Clothing,2025-11,15,accepted
+REF00186,P017,Riverside,Riverside Metro,Holiday Assistance,2025-09,11,submitted
+REF00187,P050,San Bernardino,San Bernardino Metro,Birthday Bags,2025-01,13,submitted
+REF00188,P064,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-11,2,accepted
+REF00189,P022,San Bernardino,High Desert,School Clothing,2025-06,9,submitted
+REF00190,P057,San Bernardino,High Desert,Birthday Bags,2025-11,9,declined
+REF00191,P064,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-09,8,accepted
+REF00192,P069,Riverside,High Desert,Emergency Essentials,2025-06,18,submitted
+REF00193,P042,San Bernardino,Coachella Valley,Holiday Assistance,2025-10,21,accepted
+REF00194,P030,Riverside,Riverside Metro,Emergency Essentials,2025-07,23,needs_followup
+REF00195,P042,San Bernardino,Coachella Valley,Holiday Assistance,2025-01,24,declined
+REF00196,P045,Riverside,Riverside Metro,Holiday Assistance,2025-09,27,accepted
+REF00197,P013,Riverside,Coachella Valley,Holiday Assistance,2025-03,7,submitted
+REF00198,P055,San Bernardino,High Desert,Birthday Bags,2025-02,18,accepted
+REF00199,P030,Riverside,Riverside Metro,School Clothing,2025-12,16,accepted
+REF00200,P050,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-03,21,accepted
+REF00201,P050,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-11,22,accepted
+REF00202,P061,San Bernardino,High Desert,Youth Enrichment,2025-08,15,needs_followup
+REF00203,P003,San Bernardino,Moreno Valley,Birthday Bags,2025-11,12,accepted
+REF00204,P032,Riverside,Riverside Metro,School Clothing,2025-01,7,needs_followup
+REF00205,P053,San Bernardino,Riverside Metro,Holiday Assistance,2025-04,5,accepted
+REF00206,P061,San Bernardino,High Desert,Holiday Assistance,2025-03,1,declined
+REF00207,P052,San Bernardino,Moreno Valley,School Clothing,2025-04,18,needs_followup
+REF00208,P071,Riverside,San Bernardino Metro,Youth Enrichment,2025-04,27,needs_followup
+REF00209,P061,San Bernardino,High Desert,Holiday Assistance,2025-10,6,accepted
+REF00210,P011,San Bernardino,High Desert,Holiday Assistance,2025-07,21,needs_followup
+REF00211,P031,San Bernardino,Coachella Valley,Holiday Assistance,2025-11,20,submitted
+REF00212,P029,Riverside,San Bernardino Metro,Birthday Bags,2025-12,23,submitted
+REF00213,P001,Riverside,Riverside Metro,Birthday Bags,2025-09,24,accepted
+REF00214,P031,San Bernardino,Coachella Valley,Holiday Assistance,2025-03,17,accepted
+REF00215,P036,Riverside,Moreno Valley,School Clothing,2025-09,20,accepted
+REF00216,P002,San Bernardino,High Desert,Birthday Bags,2025-10,25,accepted
+REF00217,P024,San Bernardino,Moreno Valley,Holiday Assistance,2025-02,7,needs_followup
+REF00218,P015,San Bernardino,High Desert,Holiday Assistance,2025-04,19,submitted
+REF00219,P038,Riverside,Riverside Metro,Youth Enrichment,2025-01,23,accepted
+REF00220,P032,Riverside,Riverside Metro,Holiday Assistance,2025-11,10,accepted
+REF00221,P038,Riverside,Riverside Metro,Emergency Essentials,2025-02,12,accepted
+REF00222,P057,San Bernardino,High Desert,Emergency Essentials,2025-12,27,needs_followup
+REF00223,P032,Riverside,Riverside Metro,Holiday Assistance,2025-03,25,submitted
+REF00224,P025,Riverside,San Bernardino Metro,Emergency Essentials,2025-04,24,accepted
+REF00225,P016,Riverside,Riverside Metro,Emergency Essentials,2025-08,3,submitted
+REF00226,P030,Riverside,Riverside Metro,Birthday Bags,2025-07,12,accepted
+REF00227,P046,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-12,9,accepted
+REF00228,P025,Riverside,San Bernardino Metro,School Clothing,2025-05,11,accepted
+REF00229,P001,Riverside,Riverside Metro,Birthday Bags,2025-01,23,submitted
+REF00230,P005,Riverside,San Bernardino Metro,Birthday Bags,2025-01,1,accepted
+REF00231,P042,San Bernardino,Coachella Valley,School Clothing,2025-07,17,submitted
+REF00232,P039,Riverside,High Desert,Holiday Assistance,2025-12,12,accepted
+REF00233,P010,San Bernardino,Victor Valley,School Clothing,2025-09,2,accepted
+REF00234,P035,San Bernardino,Riverside Metro,School Clothing,2025-12,6,submitted
+REF00235,P012,San Bernardino,Victor Valley,Emergency Essentials,2025-02,11,submitted
+REF00236,P020,San Bernardino,High Desert,Holiday Assistance,2025-02,13,accepted
+REF00237,P017,Riverside,Riverside Metro,Birthday Bags,2025-11,1,accepted
+REF00238,P007,San Bernardino,Moreno Valley,Birthday Bags,2025-11,21,needs_followup
+REF00239,P013,Riverside,Coachella Valley,Holiday Assistance,2025-03,11,needs_followup
+REF00240,P031,San Bernardino,Coachella Valley,Youth Enrichment,2025-06,11,accepted
+REF00241,P007,San Bernardino,Moreno Valley,Emergency Essentials,2025-12,21,accepted
+REF00242,P038,Riverside,Riverside Metro,Holiday Assistance,2025-05,24,submitted
+REF00243,P013,Riverside,Coachella Valley,School Clothing,2025-05,20,needs_followup
+REF00244,P072,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-11,12,submitted
+REF00245,P058,Riverside,High Desert,Emergency Essentials,2025-01,13,submitted
+REF00246,P048,San Bernardino,High Desert,Emergency Essentials,2025-06,6,accepted
+REF00247,P069,Riverside,High Desert,Emergency Essentials,2025-06,12,accepted
+REF00248,P016,Riverside,Riverside Metro,Holiday Assistance,2025-12,10,accepted
+REF00249,P068,Riverside,High Desert,Holiday Assistance,2025-06,21,accepted
+REF00250,P023,San Bernardino,High Desert,Emergency Essentials,2025-06,17,accepted
+REF00251,P034,Riverside,Moreno Valley,Holiday Assistance,2025-01,15,accepted
+REF00252,P004,San Bernardino,Moreno Valley,Birthday Bags,2025-08,1,accepted
+REF00253,P043,Riverside,Moreno Valley,School Clothing,2025-04,18,accepted
+REF00254,P021,San Bernardino,Moreno Valley,Birthday Bags,2025-09,10,submitted
+REF00255,P045,Riverside,Riverside Metro,Emergency Essentials,2025-09,12,submitted
+REF00256,P006,San Bernardino,Coachella Valley,Holiday Assistance,2025-04,8,accepted
+REF00257,P029,Riverside,San Bernardino Metro,School Clothing,2025-09,23,submitted
+REF00258,P065,San Bernardino,Riverside Metro,School Clothing,2025-12,9,needs_followup
+REF00259,P041,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-02,12,accepted
+REF00260,P071,Riverside,San Bernardino Metro,Holiday Assistance,2025-07,5,submitted
+REF00261,P033,San Bernardino,Riverside Metro,Youth Enrichment,2025-01,24,needs_followup
+REF00262,P025,Riverside,San Bernardino Metro,School Clothing,2025-03,19,submitted
+REF00263,P021,San Bernardino,Moreno Valley,Emergency Essentials,2025-09,5,accepted
+REF00264,P069,Riverside,High Desert,Youth Enrichment,2025-09,7,submitted
+REF00265,P023,San Bernardino,High Desert,School Clothing,2025-01,26,accepted
+REF00266,P049,San Bernardino,Coachella Valley,School Clothing,2025-03,19,accepted
+REF00267,P057,San Bernardino,High Desert,Holiday Assistance,2025-04,15,submitted
+REF00268,P046,San Bernardino,San Bernardino Metro,School Clothing,2025-02,3,submitted
+REF00269,P066,Riverside,Moreno Valley,Holiday Assistance,2025-10,19,accepted
+REF00270,P068,Riverside,High Desert,Holiday Assistance,2025-08,24,accepted
+REF00271,P046,San Bernardino,San Bernardino Metro,School Clothing,2025-02,25,accepted
+REF00272,P056,Riverside,Coachella Valley,Holiday Assistance,2025-08,23,accepted
+REF00273,P069,Riverside,High Desert,Holiday Assistance,2025-10,15,accepted
+REF00274,P024,San Bernardino,Moreno Valley,Holiday Assistance,2025-04,10,needs_followup
+REF00275,P012,San Bernardino,Victor Valley,Youth Enrichment,2025-04,4,declined
+REF00276,P023,San Bernardino,High Desert,School Clothing,2025-08,3,needs_followup
+REF00277,P071,Riverside,San Bernardino Metro,Youth Enrichment,2025-04,15,submitted
+REF00278,P020,San Bernardino,High Desert,School Clothing,2025-07,1,needs_followup
+REF00279,P061,San Bernardino,High Desert,Holiday Assistance,2025-05,4,submitted
+REF00280,P063,Riverside,Riverside Metro,Holiday Assistance,2025-03,26,accepted
+REF00281,P012,San Bernardino,Victor Valley,School Clothing,2025-02,13,accepted
+REF00282,P015,San Bernardino,High Desert,Holiday Assistance,2025-07,23,accepted
+REF00283,P064,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-09,1,needs_followup
+REF00284,P059,Riverside,Riverside Metro,School Clothing,2025-03,22,accepted
+REF00285,P049,San Bernardino,Coachella Valley,Youth Enrichment,2025-11,24,accepted
+REF00286,P016,Riverside,Riverside Metro,School Clothing,2025-08,3,declined
+REF00287,P051,San Bernardino,Riverside Metro,Holiday Assistance,2025-07,27,submitted
+REF00288,P043,Riverside,Moreno Valley,School Clothing,2025-03,14,accepted
+REF00289,P037,San Bernardino,High Desert,Youth Enrichment,2025-03,27,submitted
+REF00290,P058,Riverside,High Desert,Holiday Assistance,2025-04,15,needs_followup
+REF00291,P005,Riverside,San Bernardino Metro,Birthday Bags,2025-04,21,accepted
+REF00292,P062,Riverside,Coachella Valley,Emergency Essentials,2025-03,25,submitted
+REF00293,P046,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-11,15,accepted
+REF00294,P017,Riverside,Riverside Metro,School Clothing,2025-07,14,accepted
+REF00295,P038,Riverside,Riverside Metro,Emergency Essentials,2025-08,21,accepted
+REF00296,P048,San Bernardino,High Desert,Holiday Assistance,2025-01,19,accepted
+REF00297,P003,San Bernardino,Moreno Valley,Youth Enrichment,2025-11,27,accepted
+REF00298,P017,Riverside,Riverside Metro,Youth Enrichment,2025-03,20,accepted
+REF00299,P021,San Bernardino,Moreno Valley,Emergency Essentials,2025-09,25,accepted
+REF00300,P050,San Bernardino,San Bernardino Metro,School Clothing,2025-11,13,declined
+REF00301,P009,San Bernardino,Moreno Valley,Emergency Essentials,2025-05,1,accepted
+REF00302,P002,San Bernardino,High Desert,Emergency Essentials,2025-02,6,accepted
+REF00303,P037,San Bernardino,High Desert,Holiday Assistance,2025-11,24,accepted
+REF00304,P011,San Bernardino,High Desert,Emergency Essentials,2025-12,14,accepted
+REF00305,P021,San Bernardino,Moreno Valley,Emergency Essentials,2025-09,23,accepted
+REF00306,P067,San Bernardino,High Desert,Emergency Essentials,2025-04,14,needs_followup
+REF00307,P072,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-05,15,accepted
+REF00308,P009,San Bernardino,Moreno Valley,Holiday Assistance,2025-09,12,accepted
+REF00309,P037,San Bernardino,High Desert,Holiday Assistance,2025-01,12,accepted
+REF00310,P063,Riverside,Riverside Metro,Holiday Assistance,2025-04,23,needs_followup
+REF00311,P005,Riverside,San Bernardino Metro,Youth Enrichment,2025-08,19,accepted
+REF00312,P013,Riverside,Coachella Valley,Holiday Assistance,2025-09,10,needs_followup
+REF00313,P033,San Bernardino,Riverside Metro,Holiday Assistance,2025-08,19,declined
+REF00314,P012,San Bernardino,Victor Valley,Emergency Essentials,2025-06,18,accepted
+REF00315,P060,San Bernardino,Coachella Valley,Youth Enrichment,2025-05,19,submitted
+REF00316,P051,San Bernardino,Riverside Metro,Emergency Essentials,2025-08,3,needs_followup
+REF00317,P036,Riverside,Moreno Valley,Emergency Essentials,2025-02,8,needs_followup
+REF00318,P025,Riverside,San Bernardino Metro,School Clothing,2025-05,26,accepted
+REF00319,P032,Riverside,Riverside Metro,Emergency Essentials,2025-12,26,accepted
+REF00320,P004,San Bernardino,Moreno Valley,Emergency Essentials,2025-01,3,accepted
+REF00321,P060,San Bernardino,Coachella Valley,Emergency Essentials,2025-06,16,accepted
+REF00322,P036,Riverside,Moreno Valley,School Clothing,2025-12,18,accepted
+REF00323,P013,Riverside,Coachella Valley,Youth Enrichment,2025-07,13,accepted
+REF00324,P059,Riverside,Riverside Metro,Birthday Bags,2025-12,19,accepted
+REF00325,P033,San Bernardino,Riverside Metro,Holiday Assistance,2025-04,9,accepted
+REF00326,P023,San Bernardino,High Desert,School Clothing,2025-08,21,accepted
+REF00327,P045,Riverside,Riverside Metro,Birthday Bags,2025-09,24,needs_followup
+REF00328,P016,Riverside,Riverside Metro,Holiday Assistance,2025-03,14,accepted
+REF00329,P056,Riverside,Coachella Valley,School Clothing,2025-03,2,submitted
+REF00330,P053,San Bernardino,Riverside Metro,Birthday Bags,2025-08,10,accepted
+REF00331,P014,Riverside,Coachella Valley,Youth Enrichment,2025-09,17,submitted
+REF00332,P069,Riverside,High Desert,Holiday Assistance,2025-05,19,accepted
+REF00333,P059,Riverside,Riverside Metro,Youth Enrichment,2025-06,5,accepted
+REF00334,P002,San Bernardino,High Desert,Holiday Assistance,2025-03,1,accepted
+REF00335,P065,San Bernardino,Riverside Metro,Holiday Assistance,2025-04,18,accepted
+REF00336,P031,San Bernardino,Coachella Valley,Holiday Assistance,2025-02,24,accepted
+REF00337,P050,San Bernardino,San Bernardino Metro,School Clothing,2025-05,27,submitted
+REF00338,P039,Riverside,High Desert,School Clothing,2025-02,24,accepted
+REF00339,P002,San Bernardino,High Desert,Emergency Essentials,2025-02,5,submitted
+REF00340,P002,San Bernardino,High Desert,Youth Enrichment,2025-05,22,accepted
+REF00341,P007,San Bernardino,Moreno Valley,Birthday Bags,2025-10,5,accepted
+REF00342,P053,San Bernardino,Riverside Metro,Emergency Essentials,2025-02,15,needs_followup
+REF00343,P047,Riverside,Riverside Metro,Youth Enrichment,2025-04,8,accepted
+REF00344,P058,Riverside,High Desert,School Clothing,2025-02,20,submitted
+REF00345,P034,Riverside,Moreno Valley,School Clothing,2025-09,6,submitted
+REF00346,P048,San Bernardino,High Desert,Emergency Essentials,2025-12,22,needs_followup
+REF00347,P052,San Bernardino,Moreno Valley,School Clothing,2025-05,5,accepted
+REF00348,P021,San Bernardino,Moreno Valley,School Clothing,2025-02,1,needs_followup
+REF00349,P001,Riverside,Riverside Metro,Birthday Bags,2025-02,24,declined
+REF00350,P039,Riverside,High Desert,Holiday Assistance,2025-09,10,accepted
+REF00351,P031,San Bernardino,Coachella Valley,Youth Enrichment,2025-08,12,needs_followup
+REF00352,P068,Riverside,High Desert,Birthday Bags,2025-06,22,accepted
+REF00353,P024,San Bernardino,Moreno Valley,Holiday Assistance,2025-10,16,accepted
+REF00354,P063,Riverside,Riverside Metro,School Clothing,2025-07,9,accepted
+REF00355,P033,San Bernardino,Riverside Metro,Holiday Assistance,2025-05,15,accepted
+REF00356,P050,San Bernardino,San Bernardino Metro,Birthday Bags,2025-03,23,submitted
+REF00357,P063,Riverside,Riverside Metro,Holiday Assistance,2025-02,7,accepted
+REF00358,P002,San Bernardino,High Desert,Youth Enrichment,2025-09,4,accepted
+REF00359,P029,Riverside,San Bernardino Metro,School Clothing,2025-08,9,needs_followup
+REF00360,P038,Riverside,Riverside Metro,School Clothing,2025-08,3,accepted
+REF00361,P041,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-11,24,accepted
+REF00362,P019,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-11,2,accepted
+REF00363,P044,Riverside,Victor Valley,Holiday Assistance,2025-05,16,accepted
+REF00364,P007,San Bernardino,Moreno Valley,Holiday Assistance,2025-12,11,submitted
+REF00365,P046,San Bernardino,San Bernardino Metro,Birthday Bags,2025-10,27,accepted
+REF00366,P056,Riverside,Coachella Valley,Youth Enrichment,2025-09,25,submitted
+REF00367,P068,Riverside,High Desert,Birthday Bags,2025-06,25,declined
+REF00368,P019,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-10,19,accepted
+REF00369,P016,Riverside,Riverside Metro,Holiday Assistance,2025-01,12,accepted
+REF00370,P006,San Bernardino,Coachella Valley,Youth Enrichment,2025-04,16,accepted
+REF00371,P031,San Bernardino,Coachella Valley,Holiday Assistance,2025-12,27,accepted
+REF00372,P020,San Bernardino,High Desert,Holiday Assistance,2025-06,15,accepted
+REF00373,P068,Riverside,High Desert,Emergency Essentials,2025-08,9,accepted
+REF00374,P044,Riverside,Victor Valley,School Clothing,2025-07,21,declined
+REF00375,P025,Riverside,San Bernardino Metro,Youth Enrichment,2025-01,21,accepted
+REF00376,P043,Riverside,Moreno Valley,School Clothing,2025-01,20,accepted
+REF00377,P020,San Bernardino,High Desert,Holiday Assistance,2025-01,21,submitted
+REF00378,P021,San Bernardino,Moreno Valley,School Clothing,2025-06,5,accepted
+REF00379,P028,San Bernardino,High Desert,Birthday Bags,2025-10,27,accepted
+REF00380,P045,Riverside,Riverside Metro,Youth Enrichment,2025-06,21,submitted
+REF00381,P009,San Bernardino,Moreno Valley,Holiday Assistance,2025-10,9,accepted
+REF00382,P045,Riverside,Riverside Metro,Birthday Bags,2025-07,14,declined
+REF00383,P068,Riverside,High Desert,School Clothing,2025-07,20,accepted
+REF00384,P055,San Bernardino,High Desert,Birthday Bags,2025-06,1,needs_followup
+REF00385,P005,Riverside,San Bernardino Metro,Youth Enrichment,2025-10,20,needs_followup
+REF00386,P026,San Bernardino,Moreno Valley,Emergency Essentials,2025-05,22,needs_followup
+REF00387,P011,San Bernardino,High Desert,Birthday Bags,2025-06,13,accepted
+REF00388,P002,San Bernardino,High Desert,Birthday Bags,2025-03,22,accepted
+REF00389,P052,San Bernardino,Moreno Valley,School Clothing,2025-11,18,accepted
+REF00390,P016,Riverside,Riverside Metro,Holiday Assistance,2025-09,25,needs_followup
+REF00391,P062,Riverside,Coachella Valley,School Clothing,2025-02,21,needs_followup
+REF00392,P008,San Bernardino,Coachella Valley,School Clothing,2025-09,3,accepted
+REF00393,P051,San Bernardino,Riverside Metro,Birthday Bags,2025-02,23,accepted
+REF00394,P059,Riverside,Riverside Metro,Emergency Essentials,2025-07,21,accepted
+REF00395,P063,Riverside,Riverside Metro,Birthday Bags,2025-07,24,declined
+REF00396,P044,Riverside,Victor Valley,Holiday Assistance,2025-04,19,submitted
+REF00397,P025,Riverside,San Bernardino Metro,School Clothing,2025-11,3,accepted
+REF00398,P069,Riverside,High Desert,School Clothing,2025-11,7,accepted
+REF00399,P056,Riverside,Coachella Valley,Birthday Bags,2025-04,18,accepted
+REF00400,P065,San Bernardino,Riverside Metro,Emergency Essentials,2025-12,12,accepted
+REF00401,P063,Riverside,Riverside Metro,Holiday Assistance,2025-03,26,accepted
+REF00402,P068,Riverside,High Desert,Holiday Assistance,2025-02,6,accepted
+REF00403,P048,San Bernardino,High Desert,School Clothing,2025-10,21,submitted
+REF00404,P028,San Bernardino,High Desert,School Clothing,2025-01,5,submitted
+REF00405,P019,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-11,21,submitted
+REF00406,P034,Riverside,Moreno Valley,Birthday Bags,2025-03,6,submitted
+REF00407,P051,San Bernardino,Riverside Metro,Holiday Assistance,2025-05,17,accepted
+REF00408,P013,Riverside,Coachella Valley,School Clothing,2025-06,10,declined
+REF00409,P006,San Bernardino,Coachella Valley,Youth Enrichment,2025-07,15,accepted
+REF00410,P061,San Bernardino,High Desert,Birthday Bags,2025-08,12,accepted
+REF00411,P031,San Bernardino,Coachella Valley,Birthday Bags,2025-04,11,needs_followup
+REF00412,P060,San Bernardino,Coachella Valley,Holiday Assistance,2025-02,16,accepted
+REF00413,P006,San Bernardino,Coachella Valley,Emergency Essentials,2025-11,10,submitted
+REF00414,P035,San Bernardino,Riverside Metro,Birthday Bags,2025-04,14,accepted
+REF00415,P054,San Bernardino,Moreno Valley,Holiday Assistance,2025-09,17,needs_followup
+REF00416,P072,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-02,14,accepted
+REF00417,P045,Riverside,Riverside Metro,Youth Enrichment,2025-09,5,accepted
+REF00418,P041,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-11,16,accepted
+REF00419,P027,Riverside,Riverside Metro,Youth Enrichment,2025-02,6,declined
+REF00420,P042,San Bernardino,Coachella Valley,Youth Enrichment,2025-06,2,accepted
+REF00421,P003,San Bernardino,Moreno Valley,School Clothing,2025-09,6,accepted
+REF00422,P003,San Bernardino,Moreno Valley,Holiday Assistance,2025-05,8,accepted
+REF00423,P050,San Bernardino,San Bernardino Metro,School Clothing,2025-06,6,declined
+REF00424,P008,San Bernardino,Coachella Valley,School Clothing,2025-05,18,accepted
+REF00425,P008,San Bernardino,Coachella Valley,School Clothing,2025-07,25,accepted
+REF00426,P011,San Bernardino,High Desert,Birthday Bags,2025-05,23,accepted
+REF00427,P065,San Bernardino,Riverside Metro,Emergency Essentials,2025-01,17,accepted
+REF00428,P048,San Bernardino,High Desert,Holiday Assistance,2025-04,15,needs_followup
+REF00429,P064,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-11,2,accepted
+REF00430,P017,Riverside,Riverside Metro,School Clothing,2025-06,25,accepted
+REF00431,P054,San Bernardino,Moreno Valley,Youth Enrichment,2025-05,6,submitted
+REF00432,P026,San Bernardino,Moreno Valley,Holiday Assistance,2025-10,26,accepted
+REF00433,P034,Riverside,Moreno Valley,Birthday Bags,2025-05,21,accepted
+REF00434,P018,San Bernardino,High Desert,Holiday Assistance,2025-12,2,accepted
+REF00435,P002,San Bernardino,High Desert,Holiday Assistance,2025-11,6,accepted
+REF00436,P066,Riverside,Moreno Valley,School Clothing,2025-07,25,submitted
+REF00437,P045,Riverside,Riverside Metro,Holiday Assistance,2025-03,23,submitted
+REF00438,P044,Riverside,Victor Valley,Holiday Assistance,2025-11,14,submitted
+REF00439,P023,San Bernardino,High Desert,Holiday Assistance,2025-12,17,declined
+REF00440,P030,Riverside,Riverside Metro,School Clothing,2025-06,1,accepted
+REF00441,P025,Riverside,San Bernardino Metro,Holiday Assistance,2025-08,13,accepted
+REF00442,P041,San Bernardino,San Bernardino Metro,School Clothing,2025-02,1,submitted
+REF00443,P033,San Bernardino,Riverside Metro,Birthday Bags,2025-05,2,accepted
+REF00444,P029,Riverside,San Bernardino Metro,Holiday Assistance,2025-06,1,submitted
+REF00445,P033,San Bernardino,Riverside Metro,Youth Enrichment,2025-11,13,accepted
+REF00446,P055,San Bernardino,High Desert,Youth Enrichment,2025-02,1,accepted
+REF00447,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-09,5,submitted
+REF00448,P048,San Bernardino,High Desert,Emergency Essentials,2025-03,13,accepted
+REF00449,P040,Riverside,Victor Valley,Holiday Assistance,2025-06,9,accepted
+REF00450,P072,San Bernardino,San Bernardino Metro,School Clothing,2025-03,7,accepted
+REF00451,P008,San Bernardino,Coachella Valley,Holiday Assistance,2025-03,1,declined
+REF00452,P066,Riverside,Moreno Valley,Birthday Bags,2025-07,16,accepted
+REF00453,P042,San Bernardino,Coachella Valley,Holiday Assistance,2025-05,15,accepted
+REF00454,P048,San Bernardino,High Desert,Birthday Bags,2025-03,25,accepted
+REF00455,P071,Riverside,San Bernardino Metro,Youth Enrichment,2025-01,27,accepted
+REF00456,P057,San Bernardino,High Desert,School Clothing,2025-01,19,needs_followup
+REF00457,P038,Riverside,Riverside Metro,Holiday Assistance,2025-05,5,submitted
+REF00458,P053,San Bernardino,Riverside Metro,School Clothing,2025-11,19,accepted
+REF00459,P060,San Bernardino,Coachella Valley,Emergency Essentials,2025-04,5,accepted
+REF00460,P017,Riverside,Riverside Metro,Holiday Assistance,2025-06,10,needs_followup
+REF00461,P053,San Bernardino,Riverside Metro,Holiday Assistance,2025-04,20,needs_followup
+REF00462,P019,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-04,3,submitted
+REF00463,P018,San Bernardino,High Desert,Holiday Assistance,2025-06,25,accepted
+REF00464,P010,San Bernardino,Victor Valley,Emergency Essentials,2025-06,15,submitted
+REF00465,P034,Riverside,Moreno Valley,Youth Enrichment,2025-08,9,accepted
+REF00466,P038,Riverside,Riverside Metro,School Clothing,2025-10,24,needs_followup
+REF00467,P056,Riverside,Coachella Valley,Youth Enrichment,2025-11,13,submitted
+REF00468,P028,San Bernardino,High Desert,Birthday Bags,2025-07,5,needs_followup
+REF00469,P032,Riverside,Riverside Metro,School Clothing,2025-12,17,submitted
+REF00470,P020,San Bernardino,High Desert,School Clothing,2025-03,18,declined
+REF00471,P067,San Bernardino,High Desert,Emergency Essentials,2025-09,26,accepted
+REF00472,P054,San Bernardino,Moreno Valley,Holiday Assistance,2025-12,9,accepted
+REF00473,P043,Riverside,Moreno Valley,Holiday Assistance,2025-11,25,accepted
+REF00474,P046,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-02,9,needs_followup
+REF00475,P021,San Bernardino,Moreno Valley,Holiday Assistance,2025-05,2,accepted
+REF00476,P047,Riverside,Riverside Metro,School Clothing,2025-10,20,submitted
+REF00477,P041,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-05,25,accepted
+REF00478,P054,San Bernardino,Moreno Valley,School Clothing,2025-03,14,accepted
+REF00479,P043,Riverside,Moreno Valley,Holiday Assistance,2025-03,25,accepted
+REF00480,P064,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-12,8,needs_followup
+REF00481,P055,San Bernardino,High Desert,Holiday Assistance,2025-07,17,accepted
+REF00482,P052,San Bernardino,Moreno Valley,Holiday Assistance,2025-08,20,needs_followup
+REF00483,P037,San Bernardino,High Desert,Youth Enrichment,2025-09,8,needs_followup
+REF00484,P053,San Bernardino,Riverside Metro,Emergency Essentials,2025-04,6,submitted
+REF00485,P025,Riverside,San Bernardino Metro,Holiday Assistance,2025-06,16,accepted
+REF00486,P071,Riverside,San Bernardino Metro,School Clothing,2025-10,23,accepted
+REF00487,P055,San Bernardino,High Desert,Birthday Bags,2025-05,5,accepted
+REF00488,P062,Riverside,Coachella Valley,Emergency Essentials,2025-11,4,submitted
+REF00489,P066,Riverside,Moreno Valley,Birthday Bags,2025-08,15,accepted
+REF00490,P044,Riverside,Victor Valley,Emergency Essentials,2025-05,18,submitted
+REF00491,P066,Riverside,Moreno Valley,Youth Enrichment,2025-09,14,accepted
+REF00492,P070,Riverside,San Bernardino Metro,School Clothing,2025-09,7,accepted
+REF00493,P024,San Bernardino,Moreno Valley,Emergency Essentials,2025-10,23,accepted
+REF00494,P030,Riverside,Riverside Metro,School Clothing,2025-01,14,accepted
+REF00495,P066,Riverside,Moreno Valley,School Clothing,2025-09,13,accepted
+REF00496,P034,Riverside,Moreno Valley,School Clothing,2025-02,16,accepted
+REF00497,P025,Riverside,San Bernardino Metro,Holiday Assistance,2025-03,18,submitted
+REF00498,P052,San Bernardino,Moreno Valley,Emergency Essentials,2025-04,23,accepted
+REF00499,P003,San Bernardino,Moreno Valley,School Clothing,2025-08,24,submitted
+REF00500,P044,Riverside,Victor Valley,Holiday Assistance,2025-11,10,accepted
+REF00501,P020,San Bernardino,High Desert,Holiday Assistance,2025-09,1,accepted
+REF00502,P009,San Bernardino,Moreno Valley,Emergency Essentials,2025-12,3,accepted
+REF00503,P015,San Bernardino,High Desert,Holiday Assistance,2025-01,17,needs_followup
+REF00504,P013,Riverside,Coachella Valley,Emergency Essentials,2025-09,1,needs_followup
+REF00505,P024,San Bernardino,Moreno Valley,Holiday Assistance,2025-02,11,accepted
+REF00506,P048,San Bernardino,High Desert,Holiday Assistance,2025-06,11,needs_followup
+REF00507,P029,Riverside,San Bernardino Metro,Holiday Assistance,2025-11,1,accepted
+REF00508,P029,Riverside,San Bernardino Metro,Youth Enrichment,2025-10,27,accepted
+REF00509,P005,Riverside,San Bernardino Metro,Birthday Bags,2025-10,2,accepted
+REF00510,P002,San Bernardino,High Desert,School Clothing,2025-10,11,needs_followup
+REF00511,P067,San Bernardino,High Desert,Holiday Assistance,2025-09,11,accepted
+REF00512,P011,San Bernardino,High Desert,Youth Enrichment,2025-06,26,accepted
+REF00513,P029,Riverside,San Bernardino Metro,School Clothing,2025-05,13,submitted
+REF00514,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-10,4,accepted
+REF00515,P068,Riverside,High Desert,School Clothing,2025-11,2,accepted
+REF00516,P038,Riverside,Riverside Metro,School Clothing,2025-08,9,accepted
+REF00517,P024,San Bernardino,Moreno Valley,School Clothing,2025-03,5,needs_followup
+REF00518,P070,Riverside,San Bernardino Metro,Holiday Assistance,2025-08,18,accepted
+REF00519,P036,Riverside,Moreno Valley,Holiday Assistance,2025-07,24,submitted
+REF00520,P060,San Bernardino,Coachella Valley,Holiday Assistance,2025-06,19,accepted
+REF00521,P071,Riverside,San Bernardino Metro,School Clothing,2025-11,27,submitted
+REF00522,P036,Riverside,Moreno Valley,Birthday Bags,2025-11,2,accepted
+REF00523,P034,Riverside,Moreno Valley,Youth Enrichment,2025-05,11,declined
+REF00524,P017,Riverside,Riverside Metro,Youth Enrichment,2025-05,7,submitted
+REF00525,P053,San Bernardino,Riverside Metro,Holiday Assistance,2025-11,27,declined
+REF00526,P027,Riverside,Riverside Metro,Emergency Essentials,2025-05,17,needs_followup
+REF00527,P065,San Bernardino,Riverside Metro,Youth Enrichment,2025-11,25,accepted
+REF00528,P032,Riverside,Riverside Metro,School Clothing,2025-01,4,accepted
+REF00529,P040,Riverside,Victor Valley,Holiday Assistance,2025-11,4,submitted
+REF00530,P055,San Bernardino,High Desert,School Clothing,2025-03,4,accepted
+REF00531,P068,Riverside,High Desert,Holiday Assistance,2025-06,2,needs_followup
+REF00532,P057,San Bernardino,High Desert,Holiday Assistance,2025-12,14,accepted
+REF00533,P056,Riverside,Coachella Valley,Youth Enrichment,2025-11,9,submitted
+REF00534,P010,San Bernardino,Victor Valley,Youth Enrichment,2025-04,10,submitted
+REF00535,P048,San Bernardino,High Desert,Emergency Essentials,2025-12,15,accepted
+REF00536,P065,San Bernardino,Riverside Metro,Holiday Assistance,2025-06,10,submitted
+REF00537,P001,Riverside,Riverside Metro,Birthday Bags,2025-12,22,accepted
+REF00538,P009,San Bernardino,Moreno Valley,School Clothing,2025-08,27,accepted
+REF00539,P046,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-09,11,submitted
+REF00540,P041,San Bernardino,San Bernardino Metro,Birthday Bags,2025-11,2,submitted
+REF00541,P030,Riverside,Riverside Metro,School Clothing,2025-12,16,needs_followup
+REF00542,P020,San Bernardino,High Desert,Birthday Bags,2025-02,22,submitted
+REF00543,P056,Riverside,Coachella Valley,Holiday Assistance,2025-11,11,submitted
+REF00544,P066,Riverside,Moreno Valley,Holiday Assistance,2025-07,4,accepted
+REF00545,P003,San Bernardino,Moreno Valley,School Clothing,2025-03,3,accepted
+REF00546,P070,Riverside,San Bernardino Metro,School Clothing,2025-08,21,accepted
+REF00547,P063,Riverside,Riverside Metro,Youth Enrichment,2025-02,17,submitted
+REF00548,P062,Riverside,Coachella Valley,Birthday Bags,2025-09,21,needs_followup
+REF00549,P053,San Bernardino,Riverside Metro,Birthday Bags,2025-12,11,submitted
+REF00550,P019,San Bernardino,San Bernardino Metro,School Clothing,2025-10,7,accepted
+REF00551,P044,Riverside,Victor Valley,School Clothing,2025-07,6,accepted
+REF00552,P041,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-04,8,accepted
+REF00553,P010,San Bernardino,Victor Valley,Emergency Essentials,2025-08,2,submitted
+REF00554,P037,San Bernardino,High Desert,Youth Enrichment,2025-12,16,accepted
+REF00555,P017,Riverside,Riverside Metro,Emergency Essentials,2025-09,4,accepted
+REF00556,P014,Riverside,Coachella Valley,School Clothing,2025-03,7,accepted
+REF00557,P038,Riverside,Riverside Metro,Holiday Assistance,2025-01,23,accepted
+REF00558,P004,San Bernardino,Moreno Valley,School Clothing,2025-12,22,needs_followup
+REF00559,P060,San Bernardino,Coachella Valley,Holiday Assistance,2025-10,4,accepted
+REF00560,P057,San Bernardino,High Desert,Holiday Assistance,2025-03,12,submitted
+REF00561,P001,Riverside,Riverside Metro,School Clothing,2025-04,3,submitted
+REF00562,P021,San Bernardino,Moreno Valley,Emergency Essentials,2025-12,9,accepted
+REF00563,P052,San Bernardino,Moreno Valley,Youth Enrichment,2025-12,19,needs_followup
+REF00564,P015,San Bernardino,High Desert,Birthday Bags,2025-07,21,needs_followup
+REF00565,P023,San Bernardino,High Desert,Emergency Essentials,2025-01,15,accepted
+REF00566,P001,Riverside,Riverside Metro,Youth Enrichment,2025-09,12,accepted
+REF00567,P015,San Bernardino,High Desert,Birthday Bags,2025-09,7,submitted
+REF00568,P051,San Bernardino,Riverside Metro,Emergency Essentials,2025-09,2,submitted
+REF00569,P050,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-07,26,needs_followup
+REF00570,P022,San Bernardino,High Desert,Holiday Assistance,2025-05,27,accepted
+REF00571,P071,Riverside,San Bernardino Metro,Youth Enrichment,2025-11,14,accepted
+REF00572,P051,San Bernardino,Riverside Metro,Birthday Bags,2025-04,19,accepted
+REF00573,P032,Riverside,Riverside Metro,School Clothing,2025-05,11,accepted
+REF00574,P046,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-10,27,submitted
+REF00575,P035,San Bernardino,Riverside Metro,Birthday Bags,2025-02,5,accepted
+REF00576,P024,San Bernardino,Moreno Valley,School Clothing,2025-12,8,submitted
+REF00577,P007,San Bernardino,Moreno Valley,School Clothing,2025-10,13,submitted
+REF00578,P034,Riverside,Moreno Valley,Holiday Assistance,2025-11,4,submitted
+REF00579,P063,Riverside,Riverside Metro,Holiday Assistance,2025-11,8,declined
+REF00580,P069,Riverside,High Desert,Birthday Bags,2025-01,21,accepted
+REF00581,P025,Riverside,San Bernardino Metro,Holiday Assistance,2025-08,16,accepted
+REF00582,P059,Riverside,Riverside Metro,Holiday Assistance,2025-12,2,accepted
+REF00583,P016,Riverside,Riverside Metro,Holiday Assistance,2025-07,21,submitted
+REF00584,P053,San Bernardino,Riverside Metro,Holiday Assistance,2025-07,15,submitted
+REF00585,P044,Riverside,Victor Valley,Emergency Essentials,2025-08,8,accepted
+REF00586,P044,Riverside,Victor Valley,Holiday Assistance,2025-02,11,submitted
+REF00587,P035,San Bernardino,Riverside Metro,Youth Enrichment,2025-09,16,submitted
+REF00588,P042,San Bernardino,Coachella Valley,Emergency Essentials,2025-04,16,submitted
+REF00589,P002,San Bernardino,High Desert,Birthday Bags,2025-08,13,needs_followup
+REF00590,P028,San Bernardino,High Desert,Emergency Essentials,2025-01,11,accepted
+REF00591,P026,San Bernardino,Moreno Valley,Holiday Assistance,2025-07,11,declined
+REF00592,P008,San Bernardino,Coachella Valley,Birthday Bags,2025-01,25,accepted
+REF00593,P008,San Bernardino,Coachella Valley,Youth Enrichment,2025-07,20,submitted
+REF00594,P046,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-11,20,accepted
+REF00595,P013,Riverside,Coachella Valley,Emergency Essentials,2025-08,1,accepted
+REF00596,P005,Riverside,San Bernardino Metro,Birthday Bags,2025-04,14,accepted
+REF00597,P041,San Bernardino,San Bernardino Metro,School Clothing,2025-06,7,submitted
+REF00598,P017,Riverside,Riverside Metro,Youth Enrichment,2025-05,27,needs_followup
+REF00599,P066,Riverside,Moreno Valley,Holiday Assistance,2025-12,12,accepted
+REF00600,P004,San Bernardino,Moreno Valley,Emergency Essentials,2025-01,25,accepted
+REF00601,P066,Riverside,Moreno Valley,Holiday Assistance,2025-02,12,accepted
+REF00602,P011,San Bernardino,High Desert,School Clothing,2025-05,27,submitted
+REF00603,P021,San Bernardino,Moreno Valley,Emergency Essentials,2025-06,17,accepted
+REF00604,P059,Riverside,Riverside Metro,Holiday Assistance,2025-02,17,submitted
+REF00605,P019,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-01,17,accepted
+REF00606,P031,San Bernardino,Coachella Valley,Birthday Bags,2025-08,24,accepted
+REF00607,P053,San Bernardino,Riverside Metro,Holiday Assistance,2025-02,6,accepted
+REF00608,P007,San Bernardino,Moreno Valley,School Clothing,2025-10,9,accepted
+REF00609,P062,Riverside,Coachella Valley,Birthday Bags,2025-04,19,accepted
+REF00610,P003,San Bernardino,Moreno Valley,School Clothing,2025-04,14,submitted
+REF00611,P006,San Bernardino,Coachella Valley,Holiday Assistance,2025-03,8,accepted
+REF00612,P067,San Bernardino,High Desert,Holiday Assistance,2025-07,5,accepted
+REF00613,P047,Riverside,Riverside Metro,School Clothing,2025-08,9,needs_followup
+REF00614,P062,Riverside,Coachella Valley,Birthday Bags,2025-01,10,accepted
+REF00615,P027,Riverside,Riverside Metro,Youth Enrichment,2025-04,23,accepted
+REF00616,P002,San Bernardino,High Desert,Birthday Bags,2025-08,22,submitted
+REF00617,P002,San Bernardino,High Desert,Emergency Essentials,2025-08,15,accepted
+REF00618,P040,Riverside,Victor Valley,School Clothing,2025-06,7,accepted
+REF00619,P036,Riverside,Moreno Valley,School Clothing,2025-01,16,accepted
+REF00620,P069,Riverside,High Desert,Holiday Assistance,2025-06,22,accepted
+REF00621,P041,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-05,19,accepted
+REF00622,P020,San Bernardino,High Desert,Holiday Assistance,2025-11,20,accepted
+REF00623,P056,Riverside,Coachella Valley,Emergency Essentials,2025-12,5,submitted
+REF00624,P050,San Bernardino,San Bernardino Metro,Birthday Bags,2025-02,11,submitted
+REF00625,P040,Riverside,Victor Valley,Holiday Assistance,2025-06,21,submitted
+REF00626,P038,Riverside,Riverside Metro,Emergency Essentials,2025-04,2,accepted
+REF00627,P063,Riverside,Riverside Metro,School Clothing,2025-09,15,needs_followup
+REF00628,P060,San Bernardino,Coachella Valley,Holiday Assistance,2025-01,15,accepted
+REF00629,P013,Riverside,Coachella Valley,School Clothing,2025-01,19,accepted
+REF00630,P006,San Bernardino,Coachella Valley,Emergency Essentials,2025-09,6,accepted
+REF00631,P028,San Bernardino,High Desert,Holiday Assistance,2025-12,7,submitted
+REF00632,P056,Riverside,Coachella Valley,Youth Enrichment,2025-09,26,accepted
+REF00633,P023,San Bernardino,High Desert,Holiday Assistance,2025-05,2,submitted
+REF00634,P013,Riverside,Coachella Valley,Youth Enrichment,2025-04,20,accepted
+REF00635,P026,San Bernardino,Moreno Valley,Emergency Essentials,2025-10,17,accepted
+REF00636,P072,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-08,20,submitted
+REF00637,P044,Riverside,Victor Valley,School Clothing,2025-08,19,submitted
+REF00638,P066,Riverside,Moreno Valley,Holiday Assistance,2025-01,15,submitted
+REF00639,P015,San Bernardino,High Desert,Holiday Assistance,2025-01,4,submitted
+REF00640,P049,San Bernardino,Coachella Valley,Youth Enrichment,2025-09,2,submitted
+REF00641,P054,San Bernardino,Moreno Valley,Birthday Bags,2025-09,3,accepted
+REF00642,P017,Riverside,Riverside Metro,Holiday Assistance,2025-04,14,accepted
+REF00643,P007,San Bernardino,Moreno Valley,Holiday Assistance,2025-10,10,needs_followup
+REF00644,P012,San Bernardino,Victor Valley,School Clothing,2025-04,1,accepted
+REF00645,P063,Riverside,Riverside Metro,Holiday Assistance,2025-05,15,accepted
+REF00646,P048,San Bernardino,High Desert,Youth Enrichment,2025-10,27,submitted
+REF00647,P041,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-02,21,accepted
+REF00648,P064,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-04,16,submitted
+REF00649,P022,San Bernardino,High Desert,Emergency Essentials,2025-06,17,accepted
+REF00650,P001,Riverside,Riverside Metro,Holiday Assistance,2025-12,10,accepted
+REF00651,P064,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-06,23,accepted
+REF00652,P055,San Bernardino,High Desert,Holiday Assistance,2025-07,18,accepted
+REF00653,P003,San Bernardino,Moreno Valley,Youth Enrichment,2025-09,7,accepted
+REF00654,P058,Riverside,High Desert,Holiday Assistance,2025-03,16,needs_followup
+REF00655,P004,San Bernardino,Moreno Valley,Birthday Bags,2025-11,5,accepted
+REF00656,P041,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-10,3,submitted
+REF00657,P021,San Bernardino,Moreno Valley,Birthday Bags,2025-04,19,accepted
+REF00658,P010,San Bernardino,Victor Valley,Youth Enrichment,2025-05,7,accepted
+REF00659,P003,San Bernardino,Moreno Valley,Emergency Essentials,2025-06,25,accepted
+REF00660,P011,San Bernardino,High Desert,Birthday Bags,2025-05,16,needs_followup
+REF00661,P018,San Bernardino,High Desert,Holiday Assistance,2025-10,17,accepted
+REF00662,P030,Riverside,Riverside Metro,Holiday Assistance,2025-11,2,submitted
+REF00663,P026,San Bernardino,Moreno Valley,Emergency Essentials,2025-03,9,accepted
+REF00664,P027,Riverside,Riverside Metro,Emergency Essentials,2025-03,21,accepted
+REF00665,P001,Riverside,Riverside Metro,Birthday Bags,2025-07,21,submitted
+REF00666,P052,San Bernardino,Moreno Valley,Birthday Bags,2025-11,4,needs_followup
+REF00667,P015,San Bernardino,High Desert,Holiday Assistance,2025-04,8,accepted
+REF00668,P064,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-11,27,submitted
+REF00669,P023,San Bernardino,High Desert,Emergency Essentials,2025-12,24,accepted
+REF00670,P023,San Bernardino,High Desert,Youth Enrichment,2025-01,14,accepted
+REF00671,P053,San Bernardino,Riverside Metro,School Clothing,2025-10,27,accepted
+REF00672,P008,San Bernardino,Coachella Valley,Birthday Bags,2025-02,21,accepted
+REF00673,P062,Riverside,Coachella Valley,School Clothing,2025-07,11,submitted
+REF00674,P042,San Bernardino,Coachella Valley,Birthday Bags,2025-05,13,accepted
+REF00675,P049,San Bernardino,Coachella Valley,Emergency Essentials,2025-07,18,declined
+REF00676,P004,San Bernardino,Moreno Valley,School Clothing,2025-10,6,submitted
+REF00677,P007,San Bernardino,Moreno Valley,School Clothing,2025-12,27,needs_followup
+REF00678,P019,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-01,23,accepted
+REF00679,P011,San Bernardino,High Desert,School Clothing,2025-10,17,accepted
+REF00680,P036,Riverside,Moreno Valley,School Clothing,2025-12,27,accepted
+REF00681,P058,Riverside,High Desert,Birthday Bags,2025-08,20,accepted
+REF00682,P043,Riverside,Moreno Valley,Youth Enrichment,2025-01,22,accepted
+REF00683,P050,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-04,21,needs_followup
+REF00684,P013,Riverside,Coachella Valley,Emergency Essentials,2025-05,16,declined
+REF00685,P035,San Bernardino,Riverside Metro,Emergency Essentials,2025-12,2,accepted
+REF00686,P005,Riverside,San Bernardino Metro,Youth Enrichment,2025-06,25,accepted
+REF00687,P057,San Bernardino,High Desert,School Clothing,2025-09,2,submitted
+REF00688,P020,San Bernardino,High Desert,Holiday Assistance,2025-03,16,submitted
+REF00689,P060,San Bernardino,Coachella Valley,Birthday Bags,2025-03,13,needs_followup
+REF00690,P026,San Bernardino,Moreno Valley,Holiday Assistance,2025-04,18,submitted
+REF00691,P072,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-11,10,accepted
+REF00692,P046,San Bernardino,San Bernardino Metro,School Clothing,2025-07,5,submitted
+REF00693,P067,San Bernardino,High Desert,School Clothing,2025-07,15,accepted
+REF00694,P004,San Bernardino,Moreno Valley,Youth Enrichment,2025-03,24,accepted
+REF00695,P020,San Bernardino,High Desert,Emergency Essentials,2025-07,15,accepted
+REF00696,P021,San Bernardino,Moreno Valley,Youth Enrichment,2025-09,12,submitted
+REF00697,P039,Riverside,High Desert,School Clothing,2025-08,13,accepted
+REF00698,P043,Riverside,Moreno Valley,Emergency Essentials,2025-12,6,accepted
+REF00699,P016,Riverside,Riverside Metro,Birthday Bags,2025-02,6,submitted
+REF00700,P022,San Bernardino,High Desert,School Clothing,2025-05,11,submitted
+REF00701,P051,San Bernardino,Riverside Metro,Birthday Bags,2025-03,19,accepted
+REF00702,P006,San Bernardino,Coachella Valley,Holiday Assistance,2025-03,27,accepted
+REF00703,P070,Riverside,San Bernardino Metro,Holiday Assistance,2025-10,13,accepted
+REF00704,P035,San Bernardino,Riverside Metro,School Clothing,2025-03,5,accepted
+REF00705,P064,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-03,2,accepted
+REF00706,P072,San Bernardino,San Bernardino Metro,Birthday Bags,2025-08,22,accepted
+REF00707,P020,San Bernardino,High Desert,Holiday Assistance,2025-01,24,needs_followup
+REF00708,P048,San Bernardino,High Desert,Emergency Essentials,2025-08,23,needs_followup
+REF00709,P027,Riverside,Riverside Metro,Emergency Essentials,2025-09,11,accepted
+REF00710,P059,Riverside,Riverside Metro,Holiday Assistance,2025-04,26,submitted
+REF00711,P057,San Bernardino,High Desert,Holiday Assistance,2025-06,17,needs_followup
+REF00712,P011,San Bernardino,High Desert,Birthday Bags,2025-03,19,accepted
+REF00713,P021,San Bernardino,Moreno Valley,Emergency Essentials,2025-06,8,accepted
+REF00714,P026,San Bernardino,Moreno Valley,Birthday Bags,2025-01,20,needs_followup
+REF00715,P043,Riverside,Moreno Valley,Birthday Bags,2025-08,18,accepted
+REF00716,P054,San Bernardino,Moreno Valley,Holiday Assistance,2025-07,7,submitted
+REF00717,P071,Riverside,San Bernardino Metro,Emergency Essentials,2025-09,6,submitted
+REF00718,P048,San Bernardino,High Desert,Holiday Assistance,2025-09,1,accepted
+REF00719,P031,San Bernardino,Coachella Valley,Holiday Assistance,2025-02,19,accepted
+REF00720,P048,San Bernardino,High Desert,Emergency Essentials,2025-04,25,needs_followup
+REF00721,P060,San Bernardino,Coachella Valley,School Clothing,2025-04,27,submitted
+REF00722,P019,San Bernardino,San Bernardino Metro,Birthday Bags,2025-12,3,accepted
+REF00723,P062,Riverside,Coachella Valley,Youth Enrichment,2025-01,16,accepted
+REF00724,P012,San Bernardino,Victor Valley,Emergency Essentials,2025-12,11,submitted
+REF00725,P014,Riverside,Coachella Valley,School Clothing,2025-08,4,accepted
+REF00726,P064,San Bernardino,San Bernardino Metro,Birthday Bags,2025-01,2,accepted
+REF00727,P001,Riverside,Riverside Metro,School Clothing,2025-06,9,declined
+REF00728,P045,Riverside,Riverside Metro,Youth Enrichment,2025-04,24,accepted
+REF00729,P021,San Bernardino,Moreno Valley,Birthday Bags,2025-04,1,submitted
+REF00730,P048,San Bernardino,High Desert,Holiday Assistance,2025-05,2,accepted
+REF00731,P021,San Bernardino,Moreno Valley,School Clothing,2025-07,2,accepted
+REF00732,P004,San Bernardino,Moreno Valley,Holiday Assistance,2025-12,13,needs_followup
+REF00733,P043,Riverside,Moreno Valley,Holiday Assistance,2025-12,24,accepted
+REF00734,P055,San Bernardino,High Desert,Holiday Assistance,2025-04,2,accepted
+REF00735,P007,San Bernardino,Moreno Valley,Holiday Assistance,2025-07,25,accepted
+REF00736,P067,San Bernardino,High Desert,Birthday Bags,2025-06,21,needs_followup
+REF00737,P022,San Bernardino,High Desert,School Clothing,2025-08,25,accepted
+REF00738,P005,Riverside,San Bernardino Metro,Emergency Essentials,2025-10,25,accepted
+REF00739,P047,Riverside,Riverside Metro,School Clothing,2025-09,26,accepted
+REF00740,P072,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-05,1,accepted
+REF00741,P010,San Bernardino,Victor Valley,Holiday Assistance,2025-02,15,declined
+REF00742,P010,San Bernardino,Victor Valley,Youth Enrichment,2025-01,21,accepted
+REF00743,P028,San Bernardino,High Desert,School Clothing,2025-08,6,submitted
+REF00744,P032,Riverside,Riverside Metro,Birthday Bags,2025-08,12,accepted
+REF00745,P018,San Bernardino,High Desert,School Clothing,2025-05,16,declined
+REF00746,P031,San Bernardino,Coachella Valley,School Clothing,2025-10,8,accepted
+REF00747,P044,Riverside,Victor Valley,Emergency Essentials,2025-03,19,accepted
+REF00748,P063,Riverside,Riverside Metro,Holiday Assistance,2025-07,8,accepted
+REF00749,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-01,16,accepted
+REF00750,P006,San Bernardino,Coachella Valley,Youth Enrichment,2025-08,20,accepted
+REF00751,P015,San Bernardino,High Desert,Holiday Assistance,2025-09,27,submitted
+REF00752,P001,Riverside,Riverside Metro,Birthday Bags,2025-04,6,accepted
+REF00753,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-07,17,accepted
+REF00754,P026,San Bernardino,Moreno Valley,Birthday Bags,2025-10,15,submitted
+REF00755,P070,Riverside,San Bernardino Metro,Youth Enrichment,2025-01,10,accepted
+REF00756,P054,San Bernardino,Moreno Valley,Youth Enrichment,2025-05,11,accepted
+REF00757,P005,Riverside,San Bernardino Metro,Holiday Assistance,2025-03,20,submitted
+REF00758,P042,San Bernardino,Coachella Valley,Youth Enrichment,2025-06,19,accepted
+REF00759,P002,San Bernardino,High Desert,Birthday Bags,2025-09,13,accepted
+REF00760,P048,San Bernardino,High Desert,Birthday Bags,2025-12,25,accepted
+REF00761,P015,San Bernardino,High Desert,Holiday Assistance,2025-08,7,accepted
+REF00762,P022,San Bernardino,High Desert,Holiday Assistance,2025-07,12,accepted
+REF00763,P040,Riverside,Victor Valley,School Clothing,2025-02,26,accepted
+REF00764,P071,Riverside,San Bernardino Metro,Emergency Essentials,2025-07,27,submitted
+REF00765,P002,San Bernardino,High Desert,Birthday Bags,2025-12,27,accepted
+REF00766,P054,San Bernardino,Moreno Valley,School Clothing,2025-09,14,accepted
+REF00767,P009,San Bernardino,Moreno Valley,Holiday Assistance,2025-03,23,accepted
+REF00768,P007,San Bernardino,Moreno Valley,Birthday Bags,2025-03,6,submitted
+REF00769,P040,Riverside,Victor Valley,School Clothing,2025-01,27,accepted
+REF00770,P005,Riverside,San Bernardino Metro,Holiday Assistance,2025-05,15,accepted
+REF00771,P004,San Bernardino,Moreno Valley,School Clothing,2025-03,16,submitted
+REF00772,P020,San Bernardino,High Desert,Holiday Assistance,2025-02,18,accepted
+REF00773,P016,Riverside,Riverside Metro,Holiday Assistance,2025-06,26,accepted
+REF00774,P068,Riverside,High Desert,School Clothing,2025-04,14,submitted
+REF00775,P065,San Bernardino,Riverside Metro,Birthday Bags,2025-08,16,accepted
+REF00776,P044,Riverside,Victor Valley,Emergency Essentials,2025-01,10,accepted
+REF00777,P053,San Bernardino,Riverside Metro,School Clothing,2025-11,11,accepted
+REF00778,P059,Riverside,Riverside Metro,School Clothing,2025-03,9,submitted
+REF00779,P029,Riverside,San Bernardino Metro,Holiday Assistance,2025-06,11,submitted
+REF00780,P065,San Bernardino,Riverside Metro,Holiday Assistance,2025-09,27,accepted
+REF00781,P057,San Bernardino,High Desert,Emergency Essentials,2025-08,23,accepted
+REF00782,P062,Riverside,Coachella Valley,Youth Enrichment,2025-02,7,needs_followup
+REF00783,P018,San Bernardino,High Desert,School Clothing,2025-10,2,submitted
+REF00784,P043,Riverside,Moreno Valley,Holiday Assistance,2025-07,20,accepted
+REF00785,P022,San Bernardino,High Desert,Birthday Bags,2025-08,19,submitted
+REF00786,P030,Riverside,Riverside Metro,Holiday Assistance,2025-04,17,submitted
+REF00787,P001,Riverside,Riverside Metro,Birthday Bags,2025-04,27,accepted
+REF00788,P046,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-08,18,needs_followup
+REF00789,P034,Riverside,Moreno Valley,Emergency Essentials,2025-01,21,submitted
+REF00790,P044,Riverside,Victor Valley,Holiday Assistance,2025-08,1,accepted
+REF00791,P002,San Bernardino,High Desert,Holiday Assistance,2025-01,13,submitted
+REF00792,P033,San Bernardino,Riverside Metro,Emergency Essentials,2025-07,11,accepted
+REF00793,P058,Riverside,High Desert,Birthday Bags,2025-05,14,submitted
+REF00794,P069,Riverside,High Desert,Emergency Essentials,2025-03,11,needs_followup
+REF00795,P072,San Bernardino,San Bernardino Metro,School Clothing,2025-01,9,accepted
+REF00796,P013,Riverside,Coachella Valley,School Clothing,2025-08,9,submitted
+REF00797,P067,San Bernardino,High Desert,Holiday Assistance,2025-02,22,accepted
+REF00798,P017,Riverside,Riverside Metro,Holiday Assistance,2025-02,18,accepted
+REF00799,P060,San Bernardino,Coachella Valley,Birthday Bags,2025-08,2,accepted
+REF00800,P022,San Bernardino,High Desert,Birthday Bags,2025-01,5,accepted
+REF00801,P021,San Bernardino,Moreno Valley,Youth Enrichment,2025-05,17,declined
+REF00802,P015,San Bernardino,High Desert,Youth Enrichment,2025-06,2,accepted
+REF00803,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-01,23,accepted
+REF00804,P071,Riverside,San Bernardino Metro,Youth Enrichment,2025-01,18,needs_followup
+REF00805,P055,San Bernardino,High Desert,Holiday Assistance,2025-12,26,needs_followup
+REF00806,P057,San Bernardino,High Desert,School Clothing,2025-09,23,needs_followup
+REF00807,P016,Riverside,Riverside Metro,School Clothing,2025-12,8,submitted
+REF00808,P038,Riverside,Riverside Metro,Holiday Assistance,2025-09,2,accepted
+REF00809,P003,San Bernardino,Moreno Valley,Holiday Assistance,2025-11,8,accepted
+REF00810,P017,Riverside,Riverside Metro,Emergency Essentials,2025-09,5,accepted
+REF00811,P043,Riverside,Moreno Valley,Holiday Assistance,2025-02,7,accepted
+REF00812,P042,San Bernardino,Coachella Valley,School Clothing,2025-08,2,accepted
+REF00813,P050,San Bernardino,San Bernardino Metro,Birthday Bags,2025-05,18,accepted
+REF00814,P051,San Bernardino,Riverside Metro,School Clothing,2025-06,5,accepted
+REF00815,P052,San Bernardino,Moreno Valley,Holiday Assistance,2025-02,9,submitted
+REF00816,P017,Riverside,Riverside Metro,Holiday Assistance,2025-04,13,submitted
+REF00817,P025,Riverside,San Bernardino Metro,Emergency Essentials,2025-01,21,declined
+REF00818,P036,Riverside,Moreno Valley,School Clothing,2025-01,6,accepted
+REF00819,P029,Riverside,San Bernardino Metro,Holiday Assistance,2025-03,9,accepted
+REF00820,P015,San Bernardino,High Desert,Youth Enrichment,2025-11,12,submitted
+REF00821,P028,San Bernardino,High Desert,School Clothing,2025-03,25,accepted
+REF00822,P016,Riverside,Riverside Metro,Birthday Bags,2025-12,5,accepted
+REF00823,P005,Riverside,San Bernardino Metro,Emergency Essentials,2025-09,7,submitted
+REF00824,P011,San Bernardino,High Desert,Emergency Essentials,2025-12,11,accepted
+REF00825,P070,Riverside,San Bernardino Metro,Holiday Assistance,2025-10,3,submitted
+REF00826,P060,San Bernardino,Coachella Valley,Holiday Assistance,2025-06,3,accepted
+REF00827,P024,San Bernardino,Moreno Valley,Holiday Assistance,2025-05,7,accepted
+REF00828,P039,Riverside,High Desert,Youth Enrichment,2025-06,20,accepted
+REF00829,P012,San Bernardino,Victor Valley,Emergency Essentials,2025-04,11,accepted
+REF00830,P060,San Bernardino,Coachella Valley,School Clothing,2025-09,2,needs_followup
+REF00831,P038,Riverside,Riverside Metro,Emergency Essentials,2025-02,25,accepted
+REF00832,P066,Riverside,Moreno Valley,Holiday Assistance,2025-04,8,accepted
+REF00833,P034,Riverside,Moreno Valley,Holiday Assistance,2025-03,21,submitted
+REF00834,P060,San Bernardino,Coachella Valley,Birthday Bags,2025-12,21,needs_followup
+REF00835,P041,San Bernardino,San Bernardino Metro,School Clothing,2025-03,7,accepted
+REF00836,P001,Riverside,Riverside Metro,Holiday Assistance,2025-10,10,accepted
+REF00837,P038,Riverside,Riverside Metro,Holiday Assistance,2025-02,24,submitted
+REF00838,P060,San Bernardino,Coachella Valley,Holiday Assistance,2025-02,15,submitted
+REF00839,P060,San Bernardino,Coachella Valley,Youth Enrichment,2025-04,5,accepted
+REF00840,P048,San Bernardino,High Desert,Holiday Assistance,2025-01,26,submitted
+REF00841,P041,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-03,25,submitted
+REF00842,P045,Riverside,Riverside Metro,Holiday Assistance,2025-10,12,needs_followup
+REF00843,P072,San Bernardino,San Bernardino Metro,School Clothing,2025-02,13,submitted
+REF00844,P055,San Bernardino,High Desert,Holiday Assistance,2025-01,9,accepted
+REF00845,P028,San Bernardino,High Desert,Birthday Bags,2025-05,25,accepted
+REF00846,P005,Riverside,San Bernardino Metro,Holiday Assistance,2025-08,24,needs_followup
+REF00847,P044,Riverside,Victor Valley,Emergency Essentials,2025-03,23,accepted
+REF00848,P017,Riverside,Riverside Metro,Holiday Assistance,2025-11,20,declined
+REF00849,P046,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-08,15,accepted
+REF00850,P037,San Bernardino,High Desert,Youth Enrichment,2025-06,24,submitted
+REF00851,P063,Riverside,Riverside Metro,Birthday Bags,2025-04,6,accepted
+REF00852,P026,San Bernardino,Moreno Valley,Holiday Assistance,2025-06,23,needs_followup
+REF00853,P047,Riverside,Riverside Metro,Youth Enrichment,2025-10,18,accepted
+REF00854,P051,San Bernardino,Riverside Metro,Birthday Bags,2025-12,10,accepted
+REF00855,P030,Riverside,Riverside Metro,Youth Enrichment,2025-03,15,accepted
+REF00856,P040,Riverside,Victor Valley,School Clothing,2025-09,13,declined
+REF00857,P031,San Bernardino,Coachella Valley,Emergency Essentials,2025-03,19,accepted
+REF00858,P021,San Bernardino,Moreno Valley,Birthday Bags,2025-08,19,needs_followup
+REF00859,P042,San Bernardino,Coachella Valley,Holiday Assistance,2025-10,14,accepted
+REF00860,P067,San Bernardino,High Desert,Birthday Bags,2025-01,27,accepted
+REF00861,P035,San Bernardino,Riverside Metro,Birthday Bags,2025-05,5,accepted
+REF00862,P019,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-09,27,accepted
+REF00863,P031,San Bernardino,Coachella Valley,Youth Enrichment,2025-01,7,accepted
+REF00864,P010,San Bernardino,Victor Valley,School Clothing,2025-01,4,accepted
+REF00865,P063,Riverside,Riverside Metro,Emergency Essentials,2025-06,5,needs_followup
+REF00866,P004,San Bernardino,Moreno Valley,Birthday Bags,2025-03,17,accepted
+REF00867,P004,San Bernardino,Moreno Valley,Emergency Essentials,2025-06,21,submitted
+REF00868,P062,Riverside,Coachella Valley,Youth Enrichment,2025-10,12,accepted
+REF00869,P041,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-11,17,accepted
+REF00870,P035,San Bernardino,Riverside Metro,Birthday Bags,2025-03,25,submitted
+REF00871,P002,San Bernardino,High Desert,Emergency Essentials,2025-09,5,submitted
+REF00872,P019,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-05,12,needs_followup
+REF00873,P011,San Bernardino,High Desert,Birthday Bags,2025-12,27,accepted
+REF00874,P011,San Bernardino,High Desert,Emergency Essentials,2025-12,6,accepted
+REF00875,P029,Riverside,San Bernardino Metro,Holiday Assistance,2025-05,11,accepted
+REF00876,P057,San Bernardino,High Desert,Youth Enrichment,2025-02,18,submitted
+REF00877,P042,San Bernardino,Coachella Valley,Birthday Bags,2025-03,26,accepted
+REF00878,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-07,15,accepted
+REF00879,P020,San Bernardino,High Desert,Birthday Bags,2025-06,26,needs_followup
+REF00880,P020,San Bernardino,High Desert,Birthday Bags,2025-04,19,declined
+REF00881,P003,San Bernardino,Moreno Valley,Birthday Bags,2025-02,27,accepted
+REF00882,P018,San Bernardino,High Desert,Holiday Assistance,2025-05,23,accepted
+REF00883,P069,Riverside,High Desert,School Clothing,2025-05,6,submitted
+REF00884,P059,Riverside,Riverside Metro,Holiday Assistance,2025-08,27,submitted
+REF00885,P014,Riverside,Coachella Valley,Birthday Bags,2025-06,17,accepted
+REF00886,P027,Riverside,Riverside Metro,School Clothing,2025-10,1,submitted
+REF00887,P020,San Bernardino,High Desert,Emergency Essentials,2025-02,6,needs_followup
+REF00888,P033,San Bernardino,Riverside Metro,School Clothing,2025-05,15,accepted
+REF00889,P047,Riverside,Riverside Metro,Youth Enrichment,2025-03,12,submitted
+REF00890,P067,San Bernardino,High Desert,Youth Enrichment,2025-05,13,submitted
+REF00891,P014,Riverside,Coachella Valley,School Clothing,2025-10,9,submitted
+REF00892,P012,San Bernardino,Victor Valley,Holiday Assistance,2025-02,24,accepted
+REF00893,P001,Riverside,Riverside Metro,Holiday Assistance,2025-02,12,accepted
+REF00894,P032,Riverside,Riverside Metro,Holiday Assistance,2025-02,9,declined
+REF00895,P068,Riverside,High Desert,School Clothing,2025-10,8,accepted
+REF00896,P013,Riverside,Coachella Valley,Emergency Essentials,2025-06,19,submitted
+REF00897,P050,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-07,7,accepted
+REF00898,P046,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-03,25,accepted
+REF00899,P018,San Bernardino,High Desert,Holiday Assistance,2025-07,10,accepted
+REF00900,P028,San Bernardino,High Desert,Youth Enrichment,2025-09,24,accepted
+REF00901,P002,San Bernardino,High Desert,Holiday Assistance,2025-10,9,submitted
+REF00902,P023,San Bernardino,High Desert,Holiday Assistance,2025-03,22,accepted
+REF00903,P026,San Bernardino,Moreno Valley,Emergency Essentials,2025-09,14,accepted
+REF00904,P037,San Bernardino,High Desert,Holiday Assistance,2025-08,19,accepted
+REF00905,P053,San Bernardino,Riverside Metro,Holiday Assistance,2025-10,10,accepted
+REF00906,P018,San Bernardino,High Desert,Birthday Bags,2025-01,7,submitted
+REF00907,P057,San Bernardino,High Desert,School Clothing,2025-04,12,accepted
+REF00908,P065,San Bernardino,Riverside Metro,Birthday Bags,2025-09,13,accepted
+REF00909,P051,San Bernardino,Riverside Metro,Holiday Assistance,2025-02,25,accepted
+REF00910,P023,San Bernardino,High Desert,Emergency Essentials,2025-11,11,accepted
+REF00911,P028,San Bernardino,High Desert,School Clothing,2025-05,20,needs_followup
+REF00912,P042,San Bernardino,Coachella Valley,Holiday Assistance,2025-02,16,accepted
+REF00913,P009,San Bernardino,Moreno Valley,Birthday Bags,2025-02,27,submitted
+REF00914,P008,San Bernardino,Coachella Valley,School Clothing,2025-12,5,accepted
+REF00915,P036,Riverside,Moreno Valley,Emergency Essentials,2025-09,11,accepted
+REF00916,P047,Riverside,Riverside Metro,School Clothing,2025-12,12,accepted
+REF00917,P013,Riverside,Coachella Valley,Holiday Assistance,2025-03,10,accepted
+REF00918,P033,San Bernardino,Riverside Metro,School Clothing,2025-01,9,accepted
+REF00919,P069,Riverside,High Desert,Holiday Assistance,2025-06,10,accepted
+REF00920,P064,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-05,24,accepted
+REF00921,P055,San Bernardino,High Desert,Emergency Essentials,2025-12,5,accepted
+REF00922,P007,San Bernardino,Moreno Valley,Birthday Bags,2025-09,25,submitted
+REF00923,P059,Riverside,Riverside Metro,School Clothing,2025-04,16,submitted
+REF00924,P053,San Bernardino,Riverside Metro,Birthday Bags,2025-10,7,needs_followup
+REF00925,P063,Riverside,Riverside Metro,Emergency Essentials,2025-04,6,accepted
+REF00926,P069,Riverside,High Desert,Emergency Essentials,2025-09,23,submitted
+REF00927,P055,San Bernardino,High Desert,Emergency Essentials,2025-03,7,submitted
+REF00928,P009,San Bernardino,Moreno Valley,Holiday Assistance,2025-02,13,accepted
+REF00929,P052,San Bernardino,Moreno Valley,Emergency Essentials,2025-05,2,accepted
+REF00930,P011,San Bernardino,High Desert,School Clothing,2025-09,23,accepted
+REF00931,P040,Riverside,Victor Valley,Emergency Essentials,2025-05,26,accepted
+REF00932,P005,Riverside,San Bernardino Metro,School Clothing,2025-05,18,accepted
+REF00933,P024,San Bernardino,Moreno Valley,Holiday Assistance,2025-04,4,accepted
+REF00934,P042,San Bernardino,Coachella Valley,Youth Enrichment,2025-02,1,accepted
+REF00935,P033,San Bernardino,Riverside Metro,Birthday Bags,2025-11,5,accepted
+REF00936,P067,San Bernardino,High Desert,Holiday Assistance,2025-06,1,accepted
+REF00937,P031,San Bernardino,Coachella Valley,Emergency Essentials,2025-09,15,submitted
+REF00938,P016,Riverside,Riverside Metro,Birthday Bags,2025-02,8,accepted
+REF00939,P023,San Bernardino,High Desert,School Clothing,2025-03,9,accepted
+REF00940,P044,Riverside,Victor Valley,Birthday Bags,2025-01,20,accepted
+REF00941,P057,San Bernardino,High Desert,School Clothing,2025-01,5,accepted
+REF00942,P043,Riverside,Moreno Valley,School Clothing,2025-07,24,accepted
+REF00943,P016,Riverside,Riverside Metro,School Clothing,2025-09,25,needs_followup
+REF00944,P054,San Bernardino,Moreno Valley,Birthday Bags,2025-01,4,accepted
+REF00945,P011,San Bernardino,High Desert,School Clothing,2025-11,13,needs_followup
+REF00946,P063,Riverside,Riverside Metro,School Clothing,2025-10,23,accepted
+REF00947,P068,Riverside,High Desert,Youth Enrichment,2025-12,15,needs_followup
+REF00948,P046,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-02,13,accepted
+REF00949,P059,Riverside,Riverside Metro,School Clothing,2025-03,1,submitted
+REF00950,P019,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-02,7,submitted
+REF00951,P028,San Bernardino,High Desert,Youth Enrichment,2025-04,27,declined
+REF00952,P004,San Bernardino,Moreno Valley,Youth Enrichment,2025-04,18,submitted
+REF00953,P002,San Bernardino,High Desert,Holiday Assistance,2025-05,22,accepted
+REF00954,P032,Riverside,Riverside Metro,Birthday Bags,2025-11,10,accepted
+REF00955,P061,San Bernardino,High Desert,Holiday Assistance,2025-12,24,accepted
+REF00956,P051,San Bernardino,Riverside Metro,Holiday Assistance,2025-05,22,accepted
+REF00957,P019,San Bernardino,San Bernardino Metro,Youth Enrichment,2025-10,7,accepted
+REF00958,P070,Riverside,San Bernardino Metro,Holiday Assistance,2025-10,17,accepted
+REF00959,P051,San Bernardino,Riverside Metro,Holiday Assistance,2025-09,10,accepted
+REF00960,P033,San Bernardino,Riverside Metro,School Clothing,2025-06,26,submitted
+REF00961,P051,San Bernardino,Riverside Metro,Holiday Assistance,2025-08,5,accepted
+REF00962,P066,Riverside,Moreno Valley,Youth Enrichment,2025-05,13,submitted
+REF00963,P038,Riverside,Riverside Metro,Holiday Assistance,2025-12,21,accepted
+REF00964,P034,Riverside,Moreno Valley,Holiday Assistance,2025-06,17,submitted
+REF00965,P011,San Bernardino,High Desert,School Clothing,2025-12,11,accepted
+REF00966,P016,Riverside,Riverside Metro,Emergency Essentials,2025-03,22,submitted
+REF00967,P072,San Bernardino,San Bernardino Metro,School Clothing,2025-01,24,accepted
+REF00968,P008,San Bernardino,Coachella Valley,Youth Enrichment,2025-02,24,submitted
+REF00969,P010,San Bernardino,Victor Valley,Birthday Bags,2025-11,11,accepted
+REF00970,P021,San Bernardino,Moreno Valley,Holiday Assistance,2025-12,9,accepted
+REF00971,P007,San Bernardino,Moreno Valley,Birthday Bags,2025-05,11,submitted
+REF00972,P045,Riverside,Riverside Metro,Emergency Essentials,2025-11,11,accepted
+REF00973,P020,San Bernardino,High Desert,School Clothing,2025-06,2,submitted
+REF00974,P038,Riverside,Riverside Metro,Emergency Essentials,2025-06,8,needs_followup
+REF00975,P020,San Bernardino,High Desert,Holiday Assistance,2025-12,8,submitted
+REF00976,P028,San Bernardino,High Desert,Emergency Essentials,2025-04,20,submitted
+REF00977,P053,San Bernardino,Riverside Metro,Holiday Assistance,2025-01,6,submitted
+REF00978,P041,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-03,17,needs_followup
+REF00979,P050,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-02,4,submitted
+REF00980,P068,Riverside,High Desert,Holiday Assistance,2025-02,1,submitted
+REF00981,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-12,21,submitted
+REF00982,P054,San Bernardino,Moreno Valley,Emergency Essentials,2025-12,8,submitted
+REF00983,P059,Riverside,Riverside Metro,School Clothing,2025-10,17,accepted
+REF00984,P028,San Bernardino,High Desert,Youth Enrichment,2025-04,18,accepted
+REF00985,P012,San Bernardino,Victor Valley,Emergency Essentials,2025-05,16,submitted
+REF00986,P031,San Bernardino,Coachella Valley,School Clothing,2025-03,20,accepted
+REF00987,P048,San Bernardino,High Desert,Holiday Assistance,2025-07,24,accepted
+REF00988,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-11,13,accepted
+REF00989,P013,Riverside,Coachella Valley,Holiday Assistance,2025-06,21,accepted
+REF00990,P011,San Bernardino,High Desert,Birthday Bags,2025-12,9,accepted
+REF00991,P040,Riverside,Victor Valley,School Clothing,2025-04,21,declined
+REF00992,P043,Riverside,Moreno Valley,School Clothing,2025-07,24,needs_followup
+REF00993,P043,Riverside,Moreno Valley,Holiday Assistance,2025-08,14,submitted
+REF00994,P065,San Bernardino,Riverside Metro,Holiday Assistance,2025-12,25,accepted
+REF00995,P062,Riverside,Coachella Valley,School Clothing,2025-03,5,submitted
+REF00996,P062,Riverside,Coachella Valley,School Clothing,2025-06,15,submitted
+REF00997,P015,San Bernardino,High Desert,School Clothing,2025-04,17,accepted
+REF00998,P002,San Bernardino,High Desert,Holiday Assistance,2025-08,1,accepted
+REF00999,P007,San Bernardino,Moreno Valley,School Clothing,2025-04,19,accepted
+REF01000,P062,Riverside,Coachella Valley,Youth Enrichment,2025-11,18,needs_followup
+REF01001,P043,Riverside,Moreno Valley,School Clothing,2025-09,7,accepted
+REF01002,P017,Riverside,Riverside Metro,Emergency Essentials,2025-07,24,accepted
+REF01003,P058,Riverside,High Desert,Emergency Essentials,2025-11,23,accepted
+REF01004,P062,Riverside,Coachella Valley,Emergency Essentials,2025-11,1,accepted
+REF01005,P031,San Bernardino,Coachella Valley,Emergency Essentials,2025-07,13,submitted
+REF01006,P060,San Bernardino,Coachella Valley,Holiday Assistance,2025-01,7,needs_followup
+REF01007,P040,Riverside,Victor Valley,Holiday Assistance,2025-10,3,accepted
+REF01008,P013,Riverside,Coachella Valley,Holiday Assistance,2025-05,20,needs_followup
+REF01009,P067,San Bernardino,High Desert,Birthday Bags,2025-04,17,needs_followup
+REF01010,P048,San Bernardino,High Desert,Holiday Assistance,2025-10,25,accepted
+REF01011,P027,Riverside,Riverside Metro,Holiday Assistance,2025-12,3,accepted
+REF01012,P029,Riverside,San Bernardino Metro,Holiday Assistance,2025-08,8,submitted
+REF01013,P063,Riverside,Riverside Metro,Holiday Assistance,2025-01,14,submitted
+REF01014,P016,Riverside,Riverside Metro,Birthday Bags,2025-08,12,needs_followup
+REF01015,P051,San Bernardino,Riverside Metro,Birthday Bags,2025-03,7,accepted
+REF01016,P046,San Bernardino,San Bernardino Metro,Birthday Bags,2025-09,21,accepted
+REF01017,P013,Riverside,Coachella Valley,Emergency Essentials,2025-01,18,submitted
+REF01018,P040,Riverside,Victor Valley,School Clothing,2025-01,17,submitted
+REF01019,P013,Riverside,Coachella Valley,Holiday Assistance,2025-10,24,declined
+REF01020,P029,Riverside,San Bernardino Metro,Birthday Bags,2025-07,6,accepted
+REF01021,P067,San Bernardino,High Desert,Youth Enrichment,2025-03,18,accepted
+REF01022,P065,San Bernardino,Riverside Metro,Holiday Assistance,2025-06,8,needs_followup
+REF01023,P012,San Bernardino,Victor Valley,Holiday Assistance,2025-10,8,accepted
+REF01024,P025,Riverside,San Bernardino Metro,School Clothing,2025-12,21,needs_followup
+REF01025,P016,Riverside,Riverside Metro,Birthday Bags,2025-05,10,accepted
+REF01026,P068,Riverside,High Desert,Emergency Essentials,2025-05,27,submitted
+REF01027,P071,Riverside,San Bernardino Metro,Birthday Bags,2025-11,7,submitted
+REF01028,P034,Riverside,Moreno Valley,Holiday Assistance,2025-03,5,accepted
+REF01029,P057,San Bernardino,High Desert,Youth Enrichment,2025-06,3,submitted
+REF01030,P016,Riverside,Riverside Metro,Emergency Essentials,2025-12,26,accepted
+REF01031,P036,Riverside,Moreno Valley,School Clothing,2025-03,17,accepted
+REF01032,P014,Riverside,Coachella Valley,Holiday Assistance,2025-08,2,accepted
+REF01033,P072,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-12,19,accepted
+REF01034,P001,Riverside,Riverside Metro,Birthday Bags,2025-02,23,accepted
+REF01035,P043,Riverside,Moreno Valley,Holiday Assistance,2025-01,5,submitted
+REF01036,P043,Riverside,Moreno Valley,Birthday Bags,2025-05,16,submitted
+REF01037,P070,Riverside,San Bernardino Metro,Holiday Assistance,2025-03,21,accepted
+REF01038,P051,San Bernardino,Riverside Metro,Emergency Essentials,2025-10,5,accepted
+REF01039,P007,San Bernardino,Moreno Valley,School Clothing,2025-01,11,submitted
+REF01040,P020,San Bernardino,High Desert,Holiday Assistance,2025-11,13,accepted
+REF01041,P043,Riverside,Moreno Valley,Holiday Assistance,2025-04,3,accepted
+REF01042,P044,Riverside,Victor Valley,Emergency Essentials,2025-12,1,accepted
+REF01043,P058,Riverside,High Desert,School Clothing,2025-05,23,accepted
+REF01044,P056,Riverside,Coachella Valley,Holiday Assistance,2025-03,19,submitted
+REF01045,P015,San Bernardino,High Desert,Emergency Essentials,2025-07,17,submitted
+REF01046,P040,Riverside,Victor Valley,Holiday Assistance,2025-09,4,submitted
+REF01047,P003,San Bernardino,Moreno Valley,Birthday Bags,2025-05,7,submitted
+REF01048,P007,San Bernardino,Moreno Valley,Emergency Essentials,2025-09,13,submitted
+REF01049,P010,San Bernardino,Victor Valley,Holiday Assistance,2025-06,5,accepted
+REF01050,P038,Riverside,Riverside Metro,Emergency Essentials,2025-01,23,needs_followup
+REF01051,P066,Riverside,Moreno Valley,Holiday Assistance,2025-12,6,accepted
+REF01052,P012,San Bernardino,Victor Valley,Holiday Assistance,2025-12,22,accepted
+REF01053,P047,Riverside,Riverside Metro,Birthday Bags,2025-07,1,submitted
+REF01054,P006,San Bernardino,Coachella Valley,Birthday Bags,2025-02,11,accepted
+REF01055,P026,San Bernardino,Moreno Valley,Holiday Assistance,2025-04,11,needs_followup
+REF01056,P026,San Bernardino,Moreno Valley,Birthday Bags,2025-02,24,needs_followup
+REF01057,P024,San Bernardino,Moreno Valley,Birthday Bags,2025-07,15,accepted
+REF01058,P059,Riverside,Riverside Metro,Birthday Bags,2025-07,25,accepted
+REF01059,P016,Riverside,Riverside Metro,School Clothing,2025-11,14,accepted
+REF01060,P056,Riverside,Coachella Valley,School Clothing,2025-07,12,accepted
+REF01061,P050,San Bernardino,San Bernardino Metro,Holiday Assistance,2025-11,24,accepted
+REF01062,P029,Riverside,San Bernardino Metro,Emergency Essentials,2025-03,4,needs_followup
+REF01063,P057,San Bernardino,High Desert,Birthday Bags,2025-10,14,accepted
+REF01064,P057,San Bernardino,High Desert,Holiday Assistance,2025-02,22,accepted
+REF01065,P016,Riverside,Riverside Metro,Youth Enrichment,2025-11,12,accepted
+REF01066,P061,San Bernardino,High Desert,Holiday Assistance,2025-03,23,accepted
+REF01067,P039,Riverside,High Desert,School Clothing,2025-07,13,submitted
+REF01068,P017,Riverside,Riverside Metro,School Clothing,2025-03,17,needs_followup
+REF01069,P026,San Bernardino,Moreno Valley,Birthday Bags,2025-09,16,submitted
+REF01070,P017,Riverside,Riverside Metro,Holiday Assistance,2025-02,14,needs_followup
+REF01071,P052,San Bernardino,Moreno Valley,Emergency Essentials,2025-03,17,needs_followup
+REF01072,P046,San Bernardino,San Bernardino Metro,Birthday Bags,2025-02,19,accepted
+REF01073,P044,Riverside,Victor Valley,Birthday Bags,2025-03,11,accepted
+REF01074,P026,San Bernardino,Moreno Valley,Holiday Assistance,2025-10,24,accepted
+REF01075,P005,Riverside,San Bernardino Metro,Birthday Bags,2025-03,24,accepted
+REF01076,P069,Riverside,High Desert,Holiday Assistance,2025-01,15,accepted
+REF01077,P058,Riverside,High Desert,Birthday Bags,2025-10,17,accepted
+REF01078,P043,Riverside,Moreno Valley,School Clothing,2025-11,1,declined
+REF01079,P014,Riverside,Coachella Valley,Holiday Assistance,2025-04,17,accepted
+REF01080,P011,San Bernardino,High Desert,Youth Enrichment,2025-07,26,accepted
+REF01081,P033,San Bernardino,Riverside Metro,Birthday Bags,2025-10,15,accepted
+REF01082,P017,Riverside,Riverside Metro,Birthday Bags,2025-02,23,accepted
+REF01083,P002,San Bernardino,High Desert,Holiday Assistance,2025-04,18,needs_followup
+REF01084,P049,San Bernardino,Coachella Valley,School Clothing,2025-07,22,accepted
+REF01085,P045,Riverside,Riverside Metro,Youth Enrichment,2025-05,21,needs_followup
+REF01086,P013,Riverside,Coachella Valley,Emergency Essentials,2025-10,2,accepted
+REF01087,P022,San Bernardino,High Desert,Youth Enrichment,2025-04,9,needs_followup
+REF01088,P033,San Bernardino,Riverside Metro,Emergency Essentials,2025-10,21,submitted
+REF01089,P044,Riverside,Victor Valley,Emergency Essentials,2025-01,5,accepted
+REF01090,P063,Riverside,Riverside Metro,School Clothing,2025-01,23,accepted
+REF01091,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-05,8,needs_followup
+REF01092,P025,Riverside,San Bernardino Metro,Holiday Assistance,2025-03,15,submitted
+REF01093,P036,Riverside,Moreno Valley,School Clothing,2025-12,23,accepted
+REF01094,P055,San Bernardino,High Desert,School Clothing,2025-01,6,accepted
+REF01095,P049,San Bernardino,Coachella Valley,Birthday Bags,2025-06,3,accepted
+REF01096,P057,San Bernardino,High Desert,Birthday Bags,2025-01,10,needs_followup
+REF01097,P018,San Bernardino,High Desert,School Clothing,2025-10,26,declined
+REF01098,P050,San Bernardino,San Bernardino Metro,Birthday Bags,2025-08,11,accepted
+REF01099,P003,San Bernardino,Moreno Valley,Emergency Essentials,2025-05,16,accepted
+REF01100,P044,Riverside,Victor Valley,Holiday Assistance,2025-07,1,accepted
+REF01101,P032,Riverside,Riverside Metro,Emergency Essentials,2025-01,19,submitted
+REF01102,P057,San Bernardino,High Desert,Birthday Bags,2025-12,14,accepted
+REF01103,P060,San Bernardino,Coachella Valley,School Clothing,2025-01,8,needs_followup
+REF01104,P056,Riverside,Coachella Valley,Youth Enrichment,2025-09,11,needs_followup
+REF01105,P004,San Bernardino,Moreno Valley,Emergency Essentials,2025-02,7,accepted
+REF01106,P066,Riverside,Moreno Valley,School Clothing,2025-06,11,needs_followup
+REF01107,P036,Riverside,Moreno Valley,Holiday Assistance,2025-01,25,accepted
+REF01108,P011,San Bernardino,High Desert,Emergency Essentials,2025-12,17,submitted
+REF01109,P039,Riverside,High Desert,Birthday Bags,2025-08,3,accepted
+REF01110,P070,Riverside,San Bernardino Metro,Youth Enrichment,2025-09,26,accepted
+REF01111,P018,San Bernardino,High Desert,Holiday Assistance,2025-06,18,accepted
+REF01112,P015,San Bernardino,High Desert,Holiday Assistance,2025-07,9,accepted
+REF01113,P035,San Bernardino,Riverside Metro,Holiday Assistance,2025-11,2,accepted
+REF01114,P028,San Bernardino,High Desert,Emergency Essentials,2025-10,6,accepted
+REF01115,P064,San Bernardino,San Bernardino Metro,Emergency Essentials,2025-07,8,accepted
+REF01116,P044,Riverside,Victor Valley,Birthday Bags,2025-08,7,submitted
+REF01117,P028,San Bernardino,High Desert,Holiday Assistance,2025-10,14,accepted
+REF01118,P028,San Bernardino,High Desert,Holiday Assistance,2025-05,16,accepted
+REF01119,P025,Riverside,San Bernardino Metro,School Clothing,2025-01,27,declined
+REF01120,P022,San Bernardino,High Desert,School Clothing,2025-09,15,submitted
+REF01121,P007,San Bernardino,Moreno Valley,Holiday Assistance,2025-12,1,submitted
+REF01122,P026,San Bernardino,Moreno Valley,Birthday Bags,2025-10,4,needs_followup
+REF01123,P057,San Bernardino,High Desert,Holiday Assistance,2025-02,8,accepted
+REF01124,P027,Riverside,Riverside Metro,Emergency Essentials,2025-09,20,accepted
+REF01125,P043,Riverside,Moreno Valley,School Clothing,2025-01,22,submitted
+REF01126,P057,San Bernardino,High Desert,School Clothing,2025-10,14,needs_followup
+REF01127,P053,San Bernardino,Riverside Metro,Holiday Assistance,2025-06,15,submitted
+REF01128,P055,San Bernardino,High Desert,School Clothing,2025-05,9,submitted
+REF01129,P034,Riverside,Moreno Valley,Birthday Bags,2025-01,20,accepted
+REF01130,P005,Riverside,San Bernardino Metro,Holiday Assistance,2025-08,12,accepted
+REF01131,P001,Riverside,Riverside Metro,Holiday Assistance,2025-04,19,accepted
+REF01132,P055,San Bernardino,High Desert,Holiday Assistance,2025-01,26,submitted
+REF01133,P028,San Bernardino,High Desert,Holiday Assistance,2025-12,22,declined
+REF01134,P016,Riverside,Riverside Metro,Youth Enrichment,2025-01,20,submitted
+REF01135,P065,San Bernardino,Riverside Metro,Birthday Bags,2025-07,27,declined
+REF01136,P012,San Bernardino,Victor Valley,School Clothing,2025-12,14,accepted
+REF01137,P007,San Bernardino,Moreno Valley,Holiday Assistance,2025-09,11,needs_followup
+REF01138,P047,Riverside,Riverside Metro,School Clothing,2025-01,8,accepted
+REF01139,P018,San Bernardino,High Desert,Birthday Bags,2025-07,24,accepted
+REF01140,P053,San Bernardino,Riverside Metro,School Clothing,2025-05,5,accepted
+REF01141,P030,Riverside,Riverside Metro,Holiday Assistance,2025-01,14,accepted
+REF01142,P032,Riverside,Riverside Metro,Youth Enrichment,2025-08,14,accepted
+REF01143,P061,San Bernardino,High Desert,Birthday Bags,2025-05,24,accepted
+REF01144,P069,Riverside,High Desert,School Clothing,2025-08,3,submitted
+REF01145,P003,San Bernardino,Moreno Valley,Holiday Assistance,2025-11,3,submitted
+REF01146,P038,Riverside,Riverside Metro,Birthday Bags,2025-10,4,accepted
+REF01147,P039,Riverside,High Desert,School Clothing,2025-03,2,submitted
+REF01148,P058,Riverside,High Desert,Youth Enrichment,2025-08,25,submitted
+REF01149,P051,San Bernardino,Riverside Metro,School Clothing,2025-08,7,accepted
+REF01150,P034,Riverside,Moreno Valley,Emergency Essentials,2025-02,20,submitted

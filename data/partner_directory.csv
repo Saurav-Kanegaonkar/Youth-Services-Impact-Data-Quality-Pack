@@ -1,0 +1,73 @@
+partner_id,partner_name,partner_type,county,service_area,active
+P001,Synthetic Partner 001,school_district,Riverside,Riverside Metro,yes
+P002,Synthetic Partner 002,faith_partner,San Bernardino,High Desert,yes
+P003,Synthetic Partner 003,school_district,San Bernardino,Moreno Valley,yes
+P004,Synthetic Partner 004,school_district,San Bernardino,Moreno Valley,yes
+P005,Synthetic Partner 005,faith_partner,Riverside,San Bernardino Metro,yes
+P006,Synthetic Partner 006,faith_partner,San Bernardino,Coachella Valley,yes
+P007,Synthetic Partner 007,school_district,San Bernardino,Moreno Valley,yes
+P008,Synthetic Partner 008,school_district,San Bernardino,Coachella Valley,yes
+P009,Synthetic Partner 009,school_district,San Bernardino,Moreno Valley,yes
+P010,Synthetic Partner 010,school_district,San Bernardino,Victor Valley,yes
+P011,Synthetic Partner 011,county_agency,San Bernardino,High Desert,yes
+P012,Synthetic Partner 012,school_district,San Bernardino,Victor Valley,yes
+P013,Synthetic Partner 013,school_district,Riverside,Coachella Valley,yes
+P014,Synthetic Partner 014,community_nonprofit,Riverside,Coachella Valley,yes
+P015,Synthetic Partner 015,community_nonprofit,San Bernardino,High Desert,yes
+P016,Synthetic Partner 016,school_district,Riverside,Riverside Metro,yes
+P017,Synthetic Partner 017,faith_partner,Riverside,Riverside Metro,yes
+P018,Synthetic Partner 018,school_district,San Bernardino,High Desert,yes
+P019,Synthetic Partner 019,community_nonprofit,San Bernardino,San Bernardino Metro,yes
+P020,Synthetic Partner 020,community_nonprofit,San Bernardino,High Desert,yes
+P021,Synthetic Partner 021,county_agency,San Bernardino,Moreno Valley,yes
+P022,Synthetic Partner 022,community_nonprofit,San Bernardino,High Desert,yes
+P023,Synthetic Partner 023,faith_partner,San Bernardino,High Desert,yes
+P024,Synthetic Partner 024,school_district,San Bernardino,Moreno Valley,yes
+P025,Synthetic Partner 025,school_district,Riverside,San Bernardino Metro,yes
+P026,Synthetic Partner 026,faith_partner,San Bernardino,Moreno Valley,yes
+P027,Synthetic Partner 027,community_nonprofit,Riverside,Riverside Metro,yes
+P028,Synthetic Partner 028,county_agency,San Bernardino,High Desert,yes
+P029,Synthetic Partner 029,school_district,Riverside,San Bernardino Metro,yes
+P030,Synthetic Partner 030,community_nonprofit,Riverside,Riverside Metro,yes
+P031,Synthetic Partner 031,school_district,San Bernardino,Coachella Valley,yes
+P032,Synthetic Partner 032,faith_partner,Riverside,Riverside Metro,yes
+P033,Synthetic Partner 033,school_district,San Bernardino,Riverside Metro,yes
+P034,Synthetic Partner 034,faith_partner,Riverside,Moreno Valley,yes
+P035,Synthetic Partner 035,community_nonprofit,San Bernardino,Riverside Metro,yes
+P036,Synthetic Partner 036,community_nonprofit,Riverside,Moreno Valley,yes
+P037,Synthetic Partner 037,community_nonprofit,San Bernardino,High Desert,yes
+P038,Synthetic Partner 038,community_nonprofit,Riverside,Riverside Metro,yes
+P039,Synthetic Partner 039,community_nonprofit,Riverside,High Desert,yes
+P040,Synthetic Partner 040,community_nonprofit,Riverside,Victor Valley,yes
+P041,Synthetic Partner 041,school_district,San Bernardino,San Bernardino Metro,yes
+P042,Synthetic Partner 042,community_nonprofit,San Bernardino,Coachella Valley,no
+P043,Synthetic Partner 043,community_nonprofit,Riverside,Moreno Valley,yes
+P044,Synthetic Partner 044,school_district,Riverside,Victor Valley,yes
+P045,Synthetic Partner 045,school_district,Riverside,Riverside Metro,yes
+P046,Synthetic Partner 046,school_district,San Bernardino,San Bernardino Metro,yes
+P047,Synthetic Partner 047,community_nonprofit,Riverside,Riverside Metro,yes
+P048,Synthetic Partner 048,school_district,San Bernardino,High Desert,yes
+P049,Synthetic Partner 049,community_nonprofit,San Bernardino,Coachella Valley,yes
+P050,Synthetic Partner 050,school_district,San Bernardino,San Bernardino Metro,yes
+P051,Synthetic Partner 051,county_agency,San Bernardino,Riverside Metro,yes
+P052,Synthetic Partner 052,community_nonprofit,San Bernardino,Moreno Valley,yes
+P053,Synthetic Partner 053,school_district,San Bernardino,Riverside Metro,yes
+P054,Synthetic Partner 054,faith_partner,San Bernardino,Moreno Valley,yes
+P055,Synthetic Partner 055,community_nonprofit,San Bernardino,High Desert,yes
+P056,Synthetic Partner 056,school_district,Riverside,Coachella Valley,yes
+P057,Synthetic Partner 057,faith_partner,San Bernardino,High Desert,no
+P058,Synthetic Partner 058,county_agency,Riverside,High Desert,yes
+P059,Synthetic Partner 059,community_nonprofit,Riverside,Riverside Metro,yes
+P060,Synthetic Partner 060,school_district,San Bernardino,Coachella Valley,yes
+P061,Synthetic Partner 061,school_district,San Bernardino,High Desert,yes
+P062,Synthetic Partner 062,community_nonprofit,Riverside,Coachella Valley,yes
+P063,Synthetic Partner 063,school_district,Riverside,Riverside Metro,yes
+P064,Synthetic Partner 064,community_nonprofit,San Bernardino,San Bernardino Metro,yes
+P065,Synthetic Partner 065,school_district,San Bernardino,Riverside Metro,yes
+P066,Synthetic Partner 066,school_district,Riverside,Moreno Valley,no
+P067,Synthetic Partner 067,school_district,San Bernardino,High Desert,yes
+P068,Synthetic Partner 068,county_agency,Riverside,High Desert,yes
+P069,Synthetic Partner 069,community_nonprofit,Riverside,High Desert,yes
+P070,Synthetic Partner 070,faith_partner,Riverside,San Bernardino Metro,yes
+P071,Synthetic Partner 071,faith_partner,Riverside,San Bernardino Metro,yes
+P072,Synthetic Partner 072,community_nonprofit,San Bernardino,San Bernardino Metro,yes

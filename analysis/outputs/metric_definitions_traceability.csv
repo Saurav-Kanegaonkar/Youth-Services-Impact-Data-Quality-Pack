@@ -1,0 +1,5 @@
+metric_name,definition,source_tables,owner,refresh
+Data quality review rate,"Intake records with missing required fields, duplicate keys, or incomplete eligibility divided by total intake records.",program_intake_records,Data Specialist,weekly
+Impact reporting readiness score,"Composite of intake quality, service fulfillment, and partner coverage by program.",program_intake_records; service_events; partner_directory,Program Operations,monthly
+Partner coverage gap,Estimated referred youth minus matched service events by service area and requested program.,partner_referrals; service_events; program_intake_records,Program Partnerships,monthly
+Donor-funded utilization rate,Used donated or grant-funded units divided by allocated units by program.,donor_funded_inventory,Development and Program Operations,monthly

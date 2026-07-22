@@ -1,0 +1,6 @@
+source_system,records,records_needing_review,duplicate_key_records,missing_required_field_records,incomplete_eligibility_records,review_rate
+donor_fulfillment_export,128,29,5,15,17,0.227
+legacy_access,225,59,1,31,40,0.262
+partner_portal,754,198,20,117,134,0.263
+staff_spreadsheet,480,107,18,49,73,0.223
+volunteer_form,263,72,14,36,41,0.274

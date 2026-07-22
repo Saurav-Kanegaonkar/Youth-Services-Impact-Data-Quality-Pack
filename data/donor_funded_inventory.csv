@@ -1,0 +1,721 @@
+allocation_id,program,funder_segment,received_month,allocated_units,used_units,estimated_value,restricted_to_county
+A0001,Holiday Assistance,individual_donor,2025-01,368,220,8505.72,Either
+A0002,Youth Enrichment,individual_donor,2025-03,261,212,9878.68,Either
+A0003,Holiday Assistance,individual_donor,2025-03,385,377,15925.75,Riverside
+A0004,Holiday Assistance,individual_donor,2025-06,92,71,4519.68,Riverside
+A0005,Youth Enrichment,individual_donor,2025-06,70,44,1187.05,Either
+A0006,Holiday Assistance,individual_donor,2025-11,229,201,9777.82,Riverside
+A0007,Holiday Assistance,individual_donor,2025-05,40,35,1107.63,Either
+A0008,Holiday Assistance,corporate_drive,2025-05,71,48,1442.26,Either
+A0009,Holiday Assistance,community_event,2025-11,166,108,9562.95,Riverside
+A0010,Youth Enrichment,individual_donor,2025-10,396,272,7877.29,San Bernardino
+A0011,Birthday Bags,foundation_grant,2025-07,384,338,5779.79,Either
+A0012,Birthday Bags,corporate_drive,2025-07,125,67,1957.82,Either
+A0013,Holiday Assistance,corporate_drive,2025-09,284,207,16378.07,San Bernardino
+A0014,Holiday Assistance,individual_donor,2025-04,333,257,15998.96,San Bernardino
+A0015,School Clothing,corporate_drive,2025-11,52,43,2944.02,Either
+A0016,Birthday Bags,individual_donor,2025-04,108,70,4275.45,Either
+A0017,Emergency Essentials,foundation_grant,2025-03,327,164,20743.41,San Bernardino
+A0018,Emergency Essentials,individual_donor,2025-01,160,139,8653.81,Riverside
+A0019,Birthday Bags,individual_donor,2025-05,273,175,3493.45,Either
+A0020,School Clothing,individual_donor,2025-02,322,213,18609.37,Riverside
+A0021,Emergency Essentials,foundation_grant,2025-02,253,193,10525.88,Riverside
+A0022,Birthday Bags,individual_donor,2025-08,355,294,5002.24,San Bernardino
+A0023,Holiday Assistance,foundation_grant,2025-08,250,253,2387.73,San Bernardino
+A0024,Emergency Essentials,individual_donor,2025-11,140,120,1862.36,San Bernardino
+A0025,Holiday Assistance,foundation_grant,2025-06,286,196,5124.69,San Bernardino
+A0026,School Clothing,community_event,2025-04,411,224,16433.54,San Bernardino
+A0027,Birthday Bags,community_event,2025-06,269,188,12999.83,Either
+A0028,Holiday Assistance,individual_donor,2025-02,224,165,12278.46,Riverside
+A0029,Youth Enrichment,individual_donor,2025-01,355,249,12084.89,San Bernardino
+A0030,Birthday Bags,individual_donor,2025-02,195,188,6686.63,Either
+A0031,Holiday Assistance,foundation_grant,2025-02,110,107,6460.81,Either
+A0032,Emergency Essentials,community_event,2025-03,316,256,4471.66,Either
+A0033,Emergency Essentials,community_event,2025-12,388,377,16958.19,Either
+A0034,School Clothing,corporate_drive,2025-05,232,184,6753.09,Either
+A0035,Holiday Assistance,corporate_drive,2025-06,96,95,5674.61,Riverside
+A0036,Youth Enrichment,community_event,2025-03,337,254,17696.33,Riverside
+A0037,School Clothing,corporate_drive,2025-09,120,114,2915.69,Either
+A0038,Holiday Assistance,individual_donor,2025-05,388,328,5958.87,Riverside
+A0039,Youth Enrichment,corporate_drive,2025-03,182,182,3670.73,San Bernardino
+A0040,Holiday Assistance,foundation_grant,2025-05,135,77,3019.22,Either
+A0041,Emergency Essentials,individual_donor,2025-01,112,67,1668.48,Either
+A0042,Emergency Essentials,foundation_grant,2025-07,305,229,7958.7,Riverside
+A0043,Youth Enrichment,foundation_grant,2025-03,220,213,11757.95,Riverside
+A0044,Youth Enrichment,foundation_grant,2025-01,357,241,16689.61,Either
+A0045,School Clothing,corporate_drive,2025-08,185,165,6555.95,Either
+A0046,Youth Enrichment,individual_donor,2025-10,34,28,1002.05,Riverside
+A0047,School Clothing,individual_donor,2025-03,302,211,11879.37,Riverside
+A0048,School Clothing,individual_donor,2025-08,142,131,7117.65,Either
+A0049,School Clothing,individual_donor,2025-12,55,38,2195.91,San Bernardino
+A0050,School Clothing,foundation_grant,2025-12,134,118,5984.29,Either
+A0051,School Clothing,corporate_drive,2025-08,14,9,689.78,Either
+A0052,Emergency Essentials,community_event,2025-02,139,98,5100.13,Either
+A0053,School Clothing,individual_donor,2025-05,16,8,659.6,San Bernardino
+A0054,School Clothing,individual_donor,2025-11,410,282,14832.78,Either
+A0055,School Clothing,individual_donor,2025-01,276,184,12345.24,San Bernardino
+A0056,Emergency Essentials,foundation_grant,2025-08,298,281,15041.15,San Bernardino
+A0057,Emergency Essentials,individual_donor,2025-09,106,79,4818.59,Either
+A0058,School Clothing,individual_donor,2025-07,219,146,10431.58,Riverside
+A0059,School Clothing,corporate_drive,2025-12,159,132,1578.6,San Bernardino
+A0060,Youth Enrichment,community_event,2025-02,292,243,7264.45,San Bernardino
+A0061,Youth Enrichment,individual_donor,2025-11,50,31,1930.69,Either
+A0062,School Clothing,individual_donor,2025-05,46,30,2188.36,Riverside
+A0063,Youth Enrichment,corporate_drive,2025-04,308,255,3691.15,San Bernardino
+A0064,Holiday Assistance,community_event,2025-01,293,195,9911.58,Riverside
+A0065,Holiday Assistance,individual_donor,2025-12,177,120,6188.31,Either
+A0066,Birthday Bags,community_event,2025-12,277,171,6665.1,Either
+A0067,Emergency Essentials,community_event,2025-03,251,145,5150.65,Either
+A0068,Youth Enrichment,individual_donor,2025-05,12,9,580.15,San Bernardino
+A0069,Holiday Assistance,community_event,2025-06,296,250,5482.71,Riverside
+A0070,Holiday Assistance,community_event,2025-10,107,101,4559.13,San Bernardino
+A0071,Holiday Assistance,individual_donor,2025-06,48,47,2549.83,Either
+A0072,School Clothing,individual_donor,2025-08,201,127,3636.75,San Bernardino
+A0073,School Clothing,individual_donor,2025-09,240,182,15180.02,Either
+A0074,School Clothing,corporate_drive,2025-01,292,202,7108.53,Either
+A0075,Youth Enrichment,individual_donor,2025-07,79,55,2404.99,San Bernardino
+A0076,School Clothing,foundation_grant,2025-12,404,236,11749.37,Either
+A0077,Birthday Bags,individual_donor,2025-05,66,34,2589.78,San Bernardino
+A0078,Youth Enrichment,individual_donor,2025-06,151,79,3844.09,Riverside
+A0079,School Clothing,foundation_grant,2025-09,372,317,17499.46,Either
+A0080,School Clothing,foundation_grant,2025-10,21,10,889.05,Riverside
+A0081,School Clothing,foundation_grant,2025-09,179,114,8982.02,Riverside
+A0082,Emergency Essentials,individual_donor,2025-03,157,146,6796.86,San Bernardino
+A0083,Emergency Essentials,individual_donor,2025-10,95,49,6090.8,Riverside
+A0084,Birthday Bags,corporate_drive,2025-08,367,286,20232.72,San Bernardino
+A0085,Birthday Bags,individual_donor,2025-09,145,137,3303.97,Either
+A0086,School Clothing,community_event,2025-03,193,104,6529.31,San Bernardino
+A0087,Emergency Essentials,corporate_drive,2025-06,311,220,3218.07,Either
+A0088,Birthday Bags,corporate_drive,2025-04,240,243,5178.51,Either
+A0089,School Clothing,individual_donor,2025-05,72,38,2645.25,San Bernardino
+A0090,School Clothing,individual_donor,2025-11,237,130,4899.69,Riverside
+A0091,Holiday Assistance,corporate_drive,2025-08,64,59,2020.83,Riverside
+A0092,Holiday Assistance,foundation_grant,2025-08,410,390,23497.68,San Bernardino
+A0093,Holiday Assistance,foundation_grant,2025-04,102,80,6425.56,Riverside
+A0094,School Clothing,corporate_drive,2025-06,318,212,17716.12,Either
+A0095,Holiday Assistance,foundation_grant,2025-02,334,168,8271.86,Either
+A0096,Holiday Assistance,community_event,2025-07,409,315,22634.7,Either
+A0097,Holiday Assistance,individual_donor,2025-03,56,56,3360.07,San Bernardino
+A0098,School Clothing,individual_donor,2025-06,257,153,3602.07,Either
+A0099,Holiday Assistance,individual_donor,2025-02,326,315,13904.33,Riverside
+A0100,Emergency Essentials,foundation_grant,2025-03,341,239,3254.03,San Bernardino
+A0101,School Clothing,individual_donor,2025-04,368,324,20203.35,Either
+A0102,Emergency Essentials,individual_donor,2025-05,195,127,4751.53,Either
+A0103,Emergency Essentials,foundation_grant,2025-02,41,27,954.3,Either
+A0104,Emergency Essentials,corporate_drive,2025-06,182,183,2619.74,San Bernardino
+A0105,Holiday Assistance,individual_donor,2025-11,130,115,6479.35,Either
+A0106,School Clothing,community_event,2025-01,334,230,11704.16,Either
+A0107,Youth Enrichment,foundation_grant,2025-06,90,54,2727.61,Riverside
+A0108,Birthday Bags,individual_donor,2025-06,22,12,410.85,Riverside
+A0109,Emergency Essentials,community_event,2025-08,352,235,15084.47,Riverside
+A0110,Holiday Assistance,community_event,2025-01,94,80,5504.88,Either
+A0111,Birthday Bags,community_event,2025-05,216,191,9943.78,Either
+A0112,Holiday Assistance,individual_donor,2025-03,369,338,11641.8,Riverside
+A0113,Birthday Bags,individual_donor,2025-01,26,19,1049.41,Either
+A0114,Youth Enrichment,individual_donor,2025-12,414,347,23919.94,Either
+A0115,Birthday Bags,community_event,2025-05,270,249,15904.6,San Bernardino
+A0116,Emergency Essentials,corporate_drive,2025-09,291,294,2778.64,Either
+A0117,Youth Enrichment,corporate_drive,2025-05,387,249,20011.07,Either
+A0118,Holiday Assistance,community_event,2025-03,95,50,2841.48,Either
+A0119,Birthday Bags,foundation_grant,2025-02,372,345,16232.12,Riverside
+A0120,School Clothing,foundation_grant,2025-08,364,237,16033.68,Either
+A0121,School Clothing,community_event,2025-12,404,367,14974.0,Either
+A0122,Emergency Essentials,corporate_drive,2025-04,25,21,1228.14,San Bernardino
+A0123,School Clothing,community_event,2025-08,344,222,14354.73,San Bernardino
+A0124,School Clothing,individual_donor,2025-04,187,138,11069.48,Either
+A0125,Birthday Bags,corporate_drive,2025-05,168,128,8043.65,Either
+A0126,Holiday Assistance,community_event,2025-03,357,183,14224.98,Riverside
+A0127,Holiday Assistance,corporate_drive,2025-01,334,169,11249.3,Either
+A0128,Holiday Assistance,corporate_drive,2025-03,366,329,13481.57,San Bernardino
+A0129,School Clothing,foundation_grant,2025-07,373,230,15289.99,Either
+A0130,Birthday Bags,individual_donor,2025-01,84,43,3687.49,Riverside
+A0131,Birthday Bags,individual_donor,2025-10,218,203,9348.94,Riverside
+A0132,Holiday Assistance,individual_donor,2025-05,378,308,5769.21,Riverside
+A0133,Holiday Assistance,individual_donor,2025-04,324,303,12066.62,Either
+A0134,Birthday Bags,foundation_grant,2025-07,346,314,10851.71,Either
+A0135,Youth Enrichment,individual_donor,2025-01,262,199,3152.32,San Bernardino
+A0136,Holiday Assistance,corporate_drive,2025-06,183,97,9216.71,Riverside
+A0137,School Clothing,corporate_drive,2025-07,184,179,6030.86,Either
+A0138,Holiday Assistance,individual_donor,2025-09,26,21,1569.19,San Bernardino
+A0139,Holiday Assistance,foundation_grant,2025-07,97,70,1699.14,Either
+A0140,Youth Enrichment,corporate_drive,2025-09,361,335,15484.41,Either
+A0141,School Clothing,community_event,2025-02,217,197,9699.89,San Bernardino
+A0142,School Clothing,individual_donor,2025-11,387,388,7497.81,San Bernardino
+A0143,Emergency Essentials,individual_donor,2025-08,388,367,19146.34,Riverside
+A0144,Youth Enrichment,community_event,2025-09,270,264,5367.04,Either
+A0145,School Clothing,individual_donor,2025-01,312,296,3329.83,Riverside
+A0146,Holiday Assistance,individual_donor,2025-11,147,128,5045.4,San Bernardino
+A0147,Holiday Assistance,individual_donor,2025-03,386,322,5434.89,San Bernardino
+A0148,Emergency Essentials,corporate_drive,2025-06,91,47,3947.71,San Bernardino
+A0149,Holiday Assistance,community_event,2025-01,175,168,8408.1,San Bernardino
+A0150,School Clothing,foundation_grant,2025-06,87,74,4458.27,Riverside
+A0151,Holiday Assistance,corporate_drive,2025-01,403,395,6022.64,Either
+A0152,Holiday Assistance,individual_donor,2025-01,263,230,5295.96,Either
+A0153,School Clothing,individual_donor,2025-01,173,106,5121.08,San Bernardino
+A0154,Holiday Assistance,community_event,2025-03,163,153,7759.56,Riverside
+A0155,Holiday Assistance,community_event,2025-11,88,78,3727.67,Either
+A0156,Emergency Essentials,individual_donor,2025-06,180,119,5026.78,Either
+A0157,Youth Enrichment,corporate_drive,2025-03,244,131,10260.68,Either
+A0158,Holiday Assistance,individual_donor,2025-11,86,46,2203.84,San Bernardino
+A0159,Holiday Assistance,foundation_grant,2025-08,341,285,11787.42,San Bernardino
+A0160,Youth Enrichment,foundation_grant,2025-06,127,96,4582.93,Either
+A0161,School Clothing,corporate_drive,2025-05,63,62,2386.14,Either
+A0162,Holiday Assistance,corporate_drive,2025-01,173,127,8033.45,Riverside
+A0163,School Clothing,foundation_grant,2025-11,91,92,4478.3,Riverside
+A0164,Holiday Assistance,individual_donor,2025-12,156,138,4472.07,San Bernardino
+A0165,Holiday Assistance,community_event,2025-06,70,67,1768.07,San Bernardino
+A0166,Youth Enrichment,corporate_drive,2025-02,379,380,9023.17,Either
+A0167,Youth Enrichment,corporate_drive,2025-10,34,29,1917.54,Either
+A0168,Emergency Essentials,individual_donor,2025-06,331,216,3048.03,Either
+A0169,Holiday Assistance,individual_donor,2025-09,256,188,8108.18,Either
+A0170,Birthday Bags,foundation_grant,2025-08,40,34,635.95,Riverside
+A0171,Emergency Essentials,individual_donor,2025-08,418,321,16747.86,Riverside
+A0172,Holiday Assistance,individual_donor,2025-05,101,70,2023.32,Either
+A0173,Youth Enrichment,individual_donor,2025-03,353,177,19069.65,Either
+A0174,Youth Enrichment,foundation_grant,2025-11,264,175,11446.25,Either
+A0175,Youth Enrichment,foundation_grant,2025-01,307,190,16823.75,Either
+A0176,School Clothing,foundation_grant,2025-02,176,130,7677.3,Either
+A0177,Birthday Bags,foundation_grant,2025-05,414,348,17391.41,Either
+A0178,Holiday Assistance,individual_donor,2025-12,180,119,7396.89,Riverside
+A0179,Emergency Essentials,individual_donor,2025-11,209,128,11930.29,San Bernardino
+A0180,Holiday Assistance,community_event,2025-05,407,412,17109.89,San Bernardino
+A0181,Birthday Bags,community_event,2025-10,369,333,6685.38,Either
+A0182,Holiday Assistance,corporate_drive,2025-06,237,206,13970.94,Either
+A0183,School Clothing,foundation_grant,2025-06,413,359,6219.43,Riverside
+A0184,Emergency Essentials,individual_donor,2025-07,148,94,5231.23,Riverside
+A0185,School Clothing,corporate_drive,2025-11,329,216,14119.91,San Bernardino
+A0186,Holiday Assistance,corporate_drive,2025-01,74,69,1837.96,Riverside
+A0187,School Clothing,individual_donor,2025-05,369,233,8276.16,Riverside
+A0188,Holiday Assistance,individual_donor,2025-09,195,137,2866.73,San Bernardino
+A0189,Holiday Assistance,community_event,2025-04,358,183,5423.08,Either
+A0190,Emergency Essentials,individual_donor,2025-06,132,113,8104.64,Either
+A0191,Emergency Essentials,community_event,2025-12,15,13,916.53,Riverside
+A0192,School Clothing,community_event,2025-01,261,221,2719.33,San Bernardino
+A0193,Birthday Bags,foundation_grant,2025-11,265,168,2451.46,San Bernardino
+A0194,School Clothing,community_event,2025-07,419,384,15578.56,Either
+A0195,Youth Enrichment,community_event,2025-04,229,210,11794.82,Riverside
+A0196,Holiday Assistance,corporate_drive,2025-06,295,185,5288.21,Either
+A0197,Birthday Bags,individual_donor,2025-01,160,157,9789.33,Either
+A0198,Birthday Bags,individual_donor,2025-01,277,170,11947.18,Either
+A0199,Birthday Bags,corporate_drive,2025-01,199,168,8971.6,Either
+A0200,Holiday Assistance,community_event,2025-09,203,199,3992.84,Riverside
+A0201,Holiday Assistance,corporate_drive,2025-12,23,23,1341.36,Either
+A0202,Emergency Essentials,community_event,2025-08,197,155,4422.89,San Bernardino
+A0203,Youth Enrichment,individual_donor,2025-01,84,59,4141.33,San Bernardino
+A0204,Birthday Bags,individual_donor,2025-08,103,96,3731.02,Either
+A0205,Emergency Essentials,individual_donor,2025-11,68,42,2002.85,San Bernardino
+A0206,Youth Enrichment,community_event,2025-10,83,77,3784.69,Either
+A0207,Holiday Assistance,individual_donor,2025-07,303,301,17990.87,Riverside
+A0208,Birthday Bags,individual_donor,2025-12,292,198,17472.62,San Bernardino
+A0209,School Clothing,corporate_drive,2025-01,246,226,8751.29,Either
+A0210,Emergency Essentials,individual_donor,2025-06,44,33,2583.08,San Bernardino
+A0211,Birthday Bags,individual_donor,2025-02,132,88,5102.51,San Bernardino
+A0212,Holiday Assistance,corporate_drive,2025-12,197,142,8749.77,Either
+A0213,Holiday Assistance,community_event,2025-09,19,18,1005.43,Either
+A0214,Holiday Assistance,foundation_grant,2025-12,132,70,2428.06,San Bernardino
+A0215,School Clothing,individual_donor,2025-07,213,117,10162.26,San Bernardino
+A0216,Holiday Assistance,foundation_grant,2025-06,305,161,3577.12,San Bernardino
+A0217,Youth Enrichment,community_event,2025-04,274,272,17179.19,Either
+A0218,Holiday Assistance,corporate_drive,2025-06,377,313,23613.53,San Bernardino
+A0219,Youth Enrichment,individual_donor,2025-03,100,87,5616.04,Either
+A0220,Birthday Bags,foundation_grant,2025-10,165,84,7583.85,San Bernardino
+A0221,School Clothing,individual_donor,2025-01,12,6,132.87,San Bernardino
+A0222,School Clothing,corporate_drive,2025-03,100,84,4718.84,Riverside
+A0223,School Clothing,individual_donor,2025-02,216,133,6283.83,San Bernardino
+A0224,Holiday Assistance,individual_donor,2025-06,377,350,13244.37,Either
+A0225,Youth Enrichment,individual_donor,2025-09,342,204,12903.89,San Bernardino
+A0226,Birthday Bags,individual_donor,2025-10,76,75,1797.98,San Bernardino
+A0227,School Clothing,individual_donor,2025-04,292,207,16081.03,Riverside
+A0228,School Clothing,community_event,2025-04,188,122,6161.33,Either
+A0229,School Clothing,individual_donor,2025-10,193,153,5847.33,Either
+A0230,Youth Enrichment,corporate_drive,2025-01,187,126,10401.65,Either
+A0231,Birthday Bags,foundation_grant,2025-08,291,150,3020.74,San Bernardino
+A0232,Holiday Assistance,foundation_grant,2025-05,331,175,5219.25,Riverside
+A0233,School Clothing,foundation_grant,2025-01,378,314,10087.53,Either
+A0234,School Clothing,corporate_drive,2025-10,209,191,8397.06,Either
+A0235,Youth Enrichment,corporate_drive,2025-12,260,171,14960.45,Either
+A0236,School Clothing,foundation_grant,2025-11,278,191,17410.85,Either
+A0237,Emergency Essentials,individual_donor,2025-05,154,77,3652.08,Either
+A0238,School Clothing,corporate_drive,2025-08,326,185,5896.49,Either
+A0239,Youth Enrichment,foundation_grant,2025-10,372,227,21992.74,Either
+A0240,Youth Enrichment,individual_donor,2025-05,51,51,1024.22,San Bernardino
+A0241,Youth Enrichment,community_event,2025-10,65,38,2636.85,Riverside
+A0242,Youth Enrichment,corporate_drive,2025-09,363,361,7042.08,San Bernardino
+A0243,Holiday Assistance,corporate_drive,2025-11,161,149,10189.78,Either
+A0244,Youth Enrichment,individual_donor,2025-07,37,28,803.33,Either
+A0245,Birthday Bags,foundation_grant,2025-02,135,137,7564.37,Riverside
+A0246,School Clothing,foundation_grant,2025-01,208,117,5883.71,San Bernardino
+A0247,Holiday Assistance,foundation_grant,2025-07,409,244,14900.78,Riverside
+A0248,School Clothing,foundation_grant,2025-12,283,215,14207.43,Either
+A0249,School Clothing,foundation_grant,2025-02,232,210,3738.72,Either
+A0250,Holiday Assistance,individual_donor,2025-06,214,174,7763.89,San Bernardino
+A0251,Holiday Assistance,foundation_grant,2025-05,113,69,1249.76,Either
+A0252,Youth Enrichment,corporate_drive,2025-02,70,53,1942.35,Either
+A0253,Youth Enrichment,individual_donor,2025-05,336,264,8221.44,Riverside
+A0254,Holiday Assistance,foundation_grant,2025-03,380,203,7845.31,San Bernardino
+A0255,School Clothing,individual_donor,2025-04,387,331,6995.18,Either
+A0256,Emergency Essentials,foundation_grant,2025-02,36,18,419.52,Riverside
+A0257,Youth Enrichment,individual_donor,2025-05,66,42,3627.42,San Bernardino
+A0258,Youth Enrichment,individual_donor,2025-12,105,61,3424.77,Either
+A0259,Holiday Assistance,corporate_drive,2025-04,391,217,15839.53,Riverside
+A0260,Holiday Assistance,foundation_grant,2025-08,151,151,4393.51,Riverside
+A0261,Holiday Assistance,individual_donor,2025-09,383,290,6051.35,San Bernardino
+A0262,Birthday Bags,foundation_grant,2025-08,136,81,7900.9,San Bernardino
+A0263,Holiday Assistance,individual_donor,2025-04,387,214,14262.77,San Bernardino
+A0264,Youth Enrichment,community_event,2025-11,344,301,16185.8,San Bernardino
+A0265,Emergency Essentials,foundation_grant,2025-01,71,37,4329.35,Either
+A0266,Holiday Assistance,individual_donor,2025-11,151,130,7263.52,Either
+A0267,Youth Enrichment,community_event,2025-01,188,117,3171.05,San Bernardino
+A0268,Birthday Bags,foundation_grant,2025-08,386,355,13801.69,San Bernardino
+A0269,Birthday Bags,individual_donor,2025-02,327,289,8586.41,Either
+A0270,Emergency Essentials,corporate_drive,2025-09,85,75,4228.11,San Bernardino
+A0271,Emergency Essentials,community_event,2025-07,326,246,8640.4,Either
+A0272,School Clothing,individual_donor,2025-05,198,167,6133.66,San Bernardino
+A0273,School Clothing,individual_donor,2025-06,149,151,9641.49,San Bernardino
+A0274,Holiday Assistance,foundation_grant,2025-07,221,202,8118.21,Either
+A0275,Holiday Assistance,foundation_grant,2025-11,27,24,1282.44,Riverside
+A0276,School Clothing,individual_donor,2025-09,187,171,9870.35,Either
+A0277,School Clothing,individual_donor,2025-04,48,44,769.48,Either
+A0278,Holiday Assistance,individual_donor,2025-11,334,222,16512.57,Either
+A0279,School Clothing,individual_donor,2025-11,401,309,5626.09,San Bernardino
+A0280,Birthday Bags,individual_donor,2025-11,83,55,2887.1,Riverside
+A0281,Birthday Bags,community_event,2025-12,192,130,6754.43,Either
+A0282,Birthday Bags,foundation_grant,2025-10,79,51,1997.54,San Bernardino
+A0283,Holiday Assistance,foundation_grant,2025-08,252,130,7756.53,Either
+A0284,Emergency Essentials,individual_donor,2025-09,348,309,4483.79,San Bernardino
+A0285,Holiday Assistance,foundation_grant,2025-11,165,138,7009.88,Either
+A0286,Birthday Bags,foundation_grant,2025-10,31,23,1646.61,Riverside
+A0287,Holiday Assistance,corporate_drive,2025-02,315,305,4403.02,San Bernardino
+A0288,Holiday Assistance,corporate_drive,2025-05,234,117,14462.24,San Bernardino
+A0289,Emergency Essentials,foundation_grant,2025-04,154,83,4154.79,San Bernardino
+A0290,Holiday Assistance,community_event,2025-02,303,210,9712.9,San Bernardino
+A0291,School Clothing,foundation_grant,2025-01,382,340,15837.14,San Bernardino
+A0292,Youth Enrichment,individual_donor,2025-09,183,148,2851.73,Either
+A0293,Holiday Assistance,individual_donor,2025-01,380,287,17632.67,San Bernardino
+A0294,Birthday Bags,individual_donor,2025-01,373,300,23900.96,San Bernardino
+A0295,School Clothing,community_event,2025-12,297,288,16730.97,Either
+A0296,Holiday Assistance,corporate_drive,2025-06,313,305,2986.46,Either
+A0297,School Clothing,corporate_drive,2025-03,69,54,2488.88,San Bernardino
+A0298,Youth Enrichment,community_event,2025-10,87,69,2777.35,Riverside
+A0299,Holiday Assistance,individual_donor,2025-06,298,240,4936.13,San Bernardino
+A0300,Holiday Assistance,corporate_drive,2025-11,281,250,8603.87,San Bernardino
+A0301,School Clothing,individual_donor,2025-07,117,94,2197.1,Either
+A0302,Holiday Assistance,individual_donor,2025-12,365,272,20868.27,Riverside
+A0303,School Clothing,corporate_drive,2025-07,21,13,1028.82,Either
+A0304,Emergency Essentials,corporate_drive,2025-01,124,72,7547.45,Riverside
+A0305,Emergency Essentials,foundation_grant,2025-03,414,266,16256.36,Either
+A0306,Holiday Assistance,foundation_grant,2025-03,145,91,7514.61,Either
+A0307,Birthday Bags,corporate_drive,2025-11,91,65,1475.98,Either
+A0308,Birthday Bags,corporate_drive,2025-01,23,23,1482.47,Riverside
+A0309,Holiday Assistance,community_event,2025-09,291,278,11894.9,Either
+A0310,Holiday Assistance,community_event,2025-05,157,85,8827.34,Either
+A0311,Youth Enrichment,individual_donor,2025-03,276,251,8195.34,Either
+A0312,School Clothing,individual_donor,2025-11,204,106,6243.77,Either
+A0313,Youth Enrichment,community_event,2025-03,203,170,11417.44,San Bernardino
+A0314,School Clothing,community_event,2025-04,79,58,1099.33,San Bernardino
+A0315,School Clothing,individual_donor,2025-08,296,212,3667.91,Either
+A0316,Holiday Assistance,corporate_drive,2025-05,77,65,3553.63,Riverside
+A0317,Youth Enrichment,foundation_grant,2025-12,350,351,15000.15,San Bernardino
+A0318,Youth Enrichment,individual_donor,2025-05,208,171,9904.32,San Bernardino
+A0319,Youth Enrichment,foundation_grant,2025-06,208,177,7059.32,Either
+A0320,Holiday Assistance,foundation_grant,2025-03,237,134,14766.97,San Bernardino
+A0321,School Clothing,individual_donor,2025-04,164,139,2644.28,San Bernardino
+A0322,School Clothing,individual_donor,2025-07,67,55,2027.88,San Bernardino
+A0323,Birthday Bags,individual_donor,2025-08,292,190,10142.08,Either
+A0324,Holiday Assistance,community_event,2025-04,138,71,4744.34,San Bernardino
+A0325,School Clothing,corporate_drive,2025-03,86,82,3980.3,Riverside
+A0326,Youth Enrichment,community_event,2025-06,52,38,2082.55,San Bernardino
+A0327,Emergency Essentials,foundation_grant,2025-10,57,52,1358.45,San Bernardino
+A0328,School Clothing,individual_donor,2025-04,202,101,2521.78,Either
+A0329,School Clothing,foundation_grant,2025-08,27,16,245.07,San Bernardino
+A0330,School Clothing,foundation_grant,2025-07,65,53,1104.14,Riverside
+A0331,School Clothing,community_event,2025-12,80,58,4978.77,San Bernardino
+A0332,School Clothing,individual_donor,2025-05,371,368,21513.38,Riverside
+A0333,Holiday Assistance,corporate_drive,2025-05,330,321,14199.45,Either
+A0334,Emergency Essentials,community_event,2025-01,141,111,7246.02,Riverside
+A0335,Holiday Assistance,community_event,2025-11,82,73,887.26,Riverside
+A0336,Holiday Assistance,foundation_grant,2025-02,111,88,6613.08,Either
+A0337,Emergency Essentials,community_event,2025-12,51,44,713.73,Riverside
+A0338,Holiday Assistance,corporate_drive,2025-02,329,180,18860.39,San Bernardino
+A0339,School Clothing,foundation_grant,2025-10,307,284,10209.38,Either
+A0340,School Clothing,corporate_drive,2025-10,83,47,1605.99,San Bernardino
+A0341,Emergency Essentials,individual_donor,2025-06,414,299,19115.02,Either
+A0342,Holiday Assistance,community_event,2025-01,209,148,6067.66,Riverside
+A0343,Holiday Assistance,individual_donor,2025-10,206,199,10193.91,Either
+A0344,Birthday Bags,corporate_drive,2025-07,403,348,10484.13,Either
+A0345,Holiday Assistance,individual_donor,2025-09,380,271,18113.75,Either
+A0346,Birthday Bags,individual_donor,2025-07,54,40,2486.14,Either
+A0347,Holiday Assistance,community_event,2025-07,156,81,4119.96,San Bernardino
+A0348,School Clothing,community_event,2025-07,200,119,9412.61,San Bernardino
+A0349,Emergency Essentials,community_event,2025-09,34,27,1527.63,Riverside
+A0350,Birthday Bags,corporate_drive,2025-06,15,10,956.49,San Bernardino
+A0351,Holiday Assistance,individual_donor,2025-03,157,154,4581.73,San Bernardino
+A0352,Emergency Essentials,community_event,2025-06,13,8,766.36,Either
+A0353,Youth Enrichment,corporate_drive,2025-03,35,22,1650.88,San Bernardino
+A0354,Emergency Essentials,foundation_grant,2025-02,394,243,16219.1,San Bernardino
+A0355,Emergency Essentials,individual_donor,2025-08,230,165,7252.92,Riverside
+A0356,Youth Enrichment,foundation_grant,2025-02,35,28,2205.89,San Bernardino
+A0357,School Clothing,individual_donor,2025-11,155,91,4062.48,Either
+A0358,Emergency Essentials,community_event,2025-03,197,170,8450.42,San Bernardino
+A0359,Holiday Assistance,individual_donor,2025-02,52,43,3374.23,Either
+A0360,Emergency Essentials,community_event,2025-04,358,341,4582.29,San Bernardino
+A0361,Youth Enrichment,individual_donor,2025-05,275,206,3358.5,Riverside
+A0362,Holiday Assistance,corporate_drive,2025-07,95,49,3038.34,Riverside
+A0363,Emergency Essentials,corporate_drive,2025-06,319,259,5368.69,San Bernardino
+A0364,Youth Enrichment,individual_donor,2025-11,252,135,15751.5,Either
+A0365,School Clothing,community_event,2025-08,116,92,7131.31,San Bernardino
+A0366,Youth Enrichment,corporate_drive,2025-06,394,234,18290.7,San Bernardino
+A0367,School Clothing,individual_donor,2025-11,87,81,2294.11,San Bernardino
+A0368,Emergency Essentials,foundation_grant,2025-08,350,253,13301.44,San Bernardino
+A0369,School Clothing,corporate_drive,2025-03,411,229,5668.18,San Bernardino
+A0370,Birthday Bags,corporate_drive,2025-08,349,248,5298.11,San Bernardino
+A0371,School Clothing,corporate_drive,2025-12,367,343,12002.76,San Bernardino
+A0372,School Clothing,corporate_drive,2025-07,56,46,1753.09,Either
+A0373,Youth Enrichment,individual_donor,2025-03,40,37,2376.6,Riverside
+A0374,School Clothing,corporate_drive,2025-10,218,109,10509.0,Either
+A0375,School Clothing,foundation_grant,2025-04,258,150,15510.73,Either
+A0376,Holiday Assistance,corporate_drive,2025-03,417,356,11136.38,Either
+A0377,School Clothing,corporate_drive,2025-05,13,12,836.69,Riverside
+A0378,Youth Enrichment,individual_donor,2025-02,19,10,595.64,Either
+A0379,Holiday Assistance,individual_donor,2025-08,51,40,1601.37,Riverside
+A0380,Birthday Bags,foundation_grant,2025-12,45,25,897.84,San Bernardino
+A0381,Youth Enrichment,individual_donor,2025-10,224,227,9968.9,Riverside
+A0382,Emergency Essentials,individual_donor,2025-06,100,54,1425.51,Riverside
+A0383,School Clothing,corporate_drive,2025-04,259,223,6068.35,Either
+A0384,Holiday Assistance,corporate_drive,2025-11,131,73,4853.97,San Bernardino
+A0385,Youth Enrichment,individual_donor,2025-04,46,44,1247.4,Either
+A0386,School Clothing,corporate_drive,2025-06,19,14,1174.11,Either
+A0387,Emergency Essentials,community_event,2025-08,228,168,9088.26,Either
+A0388,Holiday Assistance,foundation_grant,2025-05,130,65,4195.24,Either
+A0389,Birthday Bags,community_event,2025-12,349,316,8242.12,Either
+A0390,Emergency Essentials,foundation_grant,2025-08,336,200,14002.94,Either
+A0391,Emergency Essentials,corporate_drive,2025-04,248,136,6967.3,Either
+A0392,School Clothing,corporate_drive,2025-06,31,21,631.5,San Bernardino
+A0393,School Clothing,community_event,2025-12,149,114,9590.02,Either
+A0394,Emergency Essentials,foundation_grant,2025-03,363,231,6088.67,Either
+A0395,School Clothing,community_event,2025-12,20,12,1088.35,San Bernardino
+A0396,Holiday Assistance,corporate_drive,2025-04,168,93,5760.17,Either
+A0397,Holiday Assistance,community_event,2025-09,360,311,21197.69,Riverside
+A0398,Birthday Bags,individual_donor,2025-05,292,177,10830.51,Either
+A0399,Birthday Bags,individual_donor,2025-04,165,86,8457.22,Riverside
+A0400,Youth Enrichment,foundation_grant,2025-10,335,233,11780.55,Either
+A0401,Emergency Essentials,community_event,2025-05,338,341,9540.49,Riverside
+A0402,Holiday Assistance,individual_donor,2025-10,324,235,20625.78,Riverside
+A0403,Emergency Essentials,foundation_grant,2025-04,28,18,649.0,Either
+A0404,Holiday Assistance,individual_donor,2025-06,115,89,1290.94,Either
+A0405,Holiday Assistance,individual_donor,2025-10,286,265,7354.72,Riverside
+A0406,Emergency Essentials,community_event,2025-02,346,337,21997.48,Either
+A0407,Emergency Essentials,community_event,2025-02,397,378,3890.31,San Bernardino
+A0408,Emergency Essentials,community_event,2025-06,270,231,13828.72,San Bernardino
+A0409,Holiday Assistance,corporate_drive,2025-07,235,168,11252.97,Either
+A0410,School Clothing,individual_donor,2025-10,50,45,2174.44,San Bernardino
+A0411,Holiday Assistance,individual_donor,2025-01,298,218,15289.93,Riverside
+A0412,School Clothing,corporate_drive,2025-11,348,265,11016.39,San Bernardino
+A0413,Holiday Assistance,community_event,2025-01,175,89,4173.28,Either
+A0414,Birthday Bags,individual_donor,2025-12,46,24,910.44,San Bernardino
+A0415,Holiday Assistance,individual_donor,2025-04,372,339,9411.38,Either
+A0416,Emergency Essentials,foundation_grant,2025-09,261,179,2838.82,San Bernardino
+A0417,Holiday Assistance,corporate_drive,2025-02,176,106,8031.66,San Bernardino
+A0418,Holiday Assistance,individual_donor,2025-10,377,207,7491.54,Either
+A0419,Holiday Assistance,corporate_drive,2025-05,36,24,2046.68,Riverside
+A0420,Youth Enrichment,individual_donor,2025-01,114,69,7126.28,Riverside
+A0421,School Clothing,foundation_grant,2025-01,402,393,15577.87,Either
+A0422,School Clothing,corporate_drive,2025-03,227,125,7847.22,San Bernardino
+A0423,Holiday Assistance,individual_donor,2025-12,231,199,3943.89,Riverside
+A0424,Youth Enrichment,community_event,2025-04,220,119,8851.78,San Bernardino
+A0425,Holiday Assistance,individual_donor,2025-10,230,172,8715.41,Riverside
+A0426,Holiday Assistance,individual_donor,2025-10,323,219,15053.97,Either
+A0427,Birthday Bags,individual_donor,2025-03,211,165,7639.93,Either
+A0428,Youth Enrichment,community_event,2025-11,407,369,12394.98,Either
+A0429,Youth Enrichment,corporate_drive,2025-07,302,194,4290.94,Riverside
+A0430,Holiday Assistance,individual_donor,2025-03,229,163,8600.54,Riverside
+A0431,Youth Enrichment,foundation_grant,2025-12,147,135,8255.53,San Bernardino
+A0432,Youth Enrichment,foundation_grant,2025-06,164,161,2938.79,Either
+A0433,Holiday Assistance,foundation_grant,2025-07,403,293,10013.47,Either
+A0434,Holiday Assistance,community_event,2025-01,240,149,13760.29,Riverside
+A0435,Holiday Assistance,foundation_grant,2025-01,334,300,18645.55,Riverside
+A0436,Emergency Essentials,foundation_grant,2025-12,242,131,3207.58,Either
+A0437,Holiday Assistance,individual_donor,2025-08,269,229,4675.29,San Bernardino
+A0438,Birthday Bags,community_event,2025-03,24,13,414.18,Either
+A0439,Birthday Bags,individual_donor,2025-01,294,151,13539.91,Either
+A0440,Holiday Assistance,corporate_drive,2025-12,70,43,3486.29,Either
+A0441,Emergency Essentials,individual_donor,2025-02,399,338,20380.17,Either
+A0442,Holiday Assistance,individual_donor,2025-08,364,349,3453.95,Either
+A0443,Holiday Assistance,foundation_grant,2025-09,214,156,7695.45,San Bernardino
+A0444,Emergency Essentials,foundation_grant,2025-06,236,154,7773.25,Either
+A0445,Emergency Essentials,individual_donor,2025-02,247,147,3758.16,Either
+A0446,Emergency Essentials,foundation_grant,2025-07,227,169,5168.11,Either
+A0447,School Clothing,foundation_grant,2025-07,255,185,4100.46,Either
+A0448,Youth Enrichment,individual_donor,2025-01,200,156,12385.25,Either
+A0449,Holiday Assistance,community_event,2025-01,161,116,4333.26,San Bernardino
+A0450,Birthday Bags,individual_donor,2025-01,62,52,3678.32,Riverside
+A0451,Holiday Assistance,corporate_drive,2025-05,199,185,11468.43,Either
+A0452,Holiday Assistance,individual_donor,2025-04,391,385,5100.97,Either
+A0453,Holiday Assistance,foundation_grant,2025-06,294,238,13102.81,Either
+A0454,School Clothing,corporate_drive,2025-04,160,115,3163.52,Riverside
+A0455,School Clothing,community_event,2025-05,13,10,334.74,Either
+A0456,Youth Enrichment,individual_donor,2025-06,100,83,3130.83,Either
+A0457,Holiday Assistance,individual_donor,2025-10,280,146,14344.1,Either
+A0458,Birthday Bags,individual_donor,2025-11,204,114,8191.66,San Bernardino
+A0459,Youth Enrichment,individual_donor,2025-10,42,31,875.07,Either
+A0460,Youth Enrichment,corporate_drive,2025-06,344,268,17363.38,San Bernardino
+A0461,School Clothing,corporate_drive,2025-06,132,66,7500.59,Riverside
+A0462,Holiday Assistance,foundation_grant,2025-01,139,121,4524.31,San Bernardino
+A0463,Emergency Essentials,individual_donor,2025-07,90,56,832.89,Either
+A0464,Emergency Essentials,corporate_drive,2025-11,186,157,6183.54,Either
+A0465,Youth Enrichment,individual_donor,2025-07,365,212,23692.62,Riverside
+A0466,Holiday Assistance,corporate_drive,2025-06,411,396,9183.16,San Bernardino
+A0467,Birthday Bags,corporate_drive,2025-08,368,349,7174.72,Either
+A0468,Birthday Bags,foundation_grant,2025-03,246,163,4233.48,San Bernardino
+A0469,Emergency Essentials,community_event,2025-08,190,116,8346.4,Either
+A0470,Youth Enrichment,foundation_grant,2025-08,65,48,720.4,Either
+A0471,Birthday Bags,individual_donor,2025-06,202,205,4698.11,Either
+A0472,Emergency Essentials,foundation_grant,2025-02,148,133,4765.31,San Bernardino
+A0473,School Clothing,corporate_drive,2025-01,329,294,10447.09,Either
+A0474,Youth Enrichment,corporate_drive,2025-08,108,92,2922.26,Either
+A0475,Emergency Essentials,individual_donor,2025-05,247,218,11350.75,Either
+A0476,Holiday Assistance,individual_donor,2025-06,132,117,8500.32,Either
+A0477,Birthday Bags,corporate_drive,2025-12,316,312,10982.82,Either
+A0478,Birthday Bags,corporate_drive,2025-07,238,194,10853.81,Either
+A0479,School Clothing,individual_donor,2025-09,59,35,2278.4,San Bernardino
+A0480,Birthday Bags,individual_donor,2025-11,130,71,5067.29,Either
+A0481,Birthday Bags,foundation_grant,2025-01,167,157,1632.49,Either
+A0482,Emergency Essentials,individual_donor,2025-02,34,28,478.86,Either
+A0483,School Clothing,foundation_grant,2025-06,257,163,9354.65,Either
+A0484,Youth Enrichment,foundation_grant,2025-12,190,113,3663.06,San Bernardino
+A0485,Emergency Essentials,individual_donor,2025-02,271,237,9088.04,San Bernardino
+A0486,School Clothing,foundation_grant,2025-12,296,172,5733.23,San Bernardino
+A0487,Emergency Essentials,individual_donor,2025-06,237,176,6596.9,Either
+A0488,School Clothing,foundation_grant,2025-12,389,274,11163.35,Either
+A0489,School Clothing,community_event,2025-12,216,180,10525.35,San Bernardino
+A0490,School Clothing,community_event,2025-04,225,143,14555.01,Either
+A0491,School Clothing,individual_donor,2025-03,130,90,2627.9,San Bernardino
+A0492,Youth Enrichment,individual_donor,2025-01,346,233,10103.38,Either
+A0493,Emergency Essentials,foundation_grant,2025-10,161,126,9070.31,San Bernardino
+A0494,School Clothing,individual_donor,2025-02,279,205,17533.72,Riverside
+A0495,Youth Enrichment,individual_donor,2025-09,358,284,9188.49,Riverside
+A0496,Birthday Bags,foundation_grant,2025-07,279,216,11227.43,Either
+A0497,School Clothing,community_event,2025-03,231,185,12107.38,Riverside
+A0498,School Clothing,individual_donor,2025-05,117,66,5682.53,Either
+A0499,Holiday Assistance,community_event,2025-06,392,324,24342.86,Riverside
+A0500,School Clothing,corporate_drive,2025-04,173,174,9874.11,Riverside
+A0501,Holiday Assistance,foundation_grant,2025-04,53,51,493.68,San Bernardino
+A0502,Birthday Bags,foundation_grant,2025-08,271,269,6880.16,Either
+A0503,Holiday Assistance,community_event,2025-01,158,97,2520.19,Riverside
+A0504,Emergency Essentials,foundation_grant,2025-05,294,148,16528.17,Either
+A0505,School Clothing,individual_donor,2025-10,208,147,12774.81,Either
+A0506,School Clothing,corporate_drive,2025-01,303,235,17331.2,San Bernardino
+A0507,School Clothing,corporate_drive,2025-08,96,52,1172.81,San Bernardino
+A0508,School Clothing,community_event,2025-08,389,384,7167.86,Riverside
+A0509,Youth Enrichment,community_event,2025-09,396,310,10586.52,Either
+A0510,School Clothing,corporate_drive,2025-12,400,302,9172.31,San Bernardino
+A0511,School Clothing,individual_donor,2025-12,241,158,8652.19,San Bernardino
+A0512,Holiday Assistance,foundation_grant,2025-10,216,117,7260.46,Either
+A0513,Holiday Assistance,foundation_grant,2025-11,245,228,13613.25,San Bernardino
+A0514,Holiday Assistance,individual_donor,2025-04,114,106,1420.76,San Bernardino
+A0515,Youth Enrichment,individual_donor,2025-03,107,58,5356.5,Riverside
+A0516,Holiday Assistance,foundation_grant,2025-11,73,56,3377.39,Riverside
+A0517,Emergency Essentials,individual_donor,2025-02,193,132,4694.43,Either
+A0518,Birthday Bags,foundation_grant,2025-11,166,121,7666.41,Either
+A0519,Birthday Bags,community_event,2025-10,50,25,2604.56,Riverside
+A0520,Holiday Assistance,individual_donor,2025-05,77,46,3354.56,Riverside
+A0521,Birthday Bags,individual_donor,2025-06,330,228,18813.17,Either
+A0522,School Clothing,corporate_drive,2025-11,103,71,4129.11,Either
+A0523,Emergency Essentials,individual_donor,2025-02,395,351,16240.35,Either
+A0524,Holiday Assistance,community_event,2025-01,133,110,6920.71,Either
+A0525,School Clothing,individual_donor,2025-01,376,309,13733.74,Either
+A0526,School Clothing,foundation_grant,2025-12,74,41,3056.7,Riverside
+A0527,Emergency Essentials,community_event,2025-10,92,70,3776.7,San Bernardino
+A0528,Holiday Assistance,individual_donor,2025-09,89,69,4545.35,Either
+A0529,Youth Enrichment,corporate_drive,2025-01,43,42,2264.77,San Bernardino
+A0530,School Clothing,individual_donor,2025-10,287,279,8685.68,San Bernardino
+A0531,Birthday Bags,foundation_grant,2025-08,413,322,11249.07,San Bernardino
+A0532,Holiday Assistance,foundation_grant,2025-10,394,296,15529.59,Either
+A0533,Holiday Assistance,individual_donor,2025-05,352,228,6054.27,Either
+A0534,School Clothing,individual_donor,2025-07,324,176,12167.44,San Bernardino
+A0535,Holiday Assistance,community_event,2025-11,251,223,15888.27,San Bernardino
+A0536,Birthday Bags,corporate_drive,2025-01,257,186,10677.5,Either
+A0537,Holiday Assistance,individual_donor,2025-02,276,245,9353.53,Riverside
+A0538,Emergency Essentials,individual_donor,2025-08,308,158,16635.44,San Bernardino
+A0539,Emergency Essentials,foundation_grant,2025-07,35,22,990.7,Either
+A0540,Youth Enrichment,individual_donor,2025-03,391,369,9962.55,Either
+A0541,Emergency Essentials,individual_donor,2025-02,370,352,10291.26,Riverside
+A0542,School Clothing,corporate_drive,2025-04,149,111,4948.74,Either
+A0543,Youth Enrichment,foundation_grant,2025-05,176,111,2601.86,Either
+A0544,Birthday Bags,foundation_grant,2025-12,232,161,12968.58,Either
+A0545,Birthday Bags,individual_donor,2025-06,336,236,4884.64,San Bernardino
+A0546,Youth Enrichment,individual_donor,2025-10,327,182,11091.68,Either
+A0547,School Clothing,foundation_grant,2025-05,79,55,897.32,Riverside
+A0548,Youth Enrichment,corporate_drive,2025-04,96,48,2573.27,San Bernardino
+A0549,Holiday Assistance,foundation_grant,2025-02,83,73,3324.23,San Bernardino
+A0550,School Clothing,corporate_drive,2025-04,42,34,2668.24,Either
+A0551,Holiday Assistance,individual_donor,2025-08,413,237,11521.61,San Bernardino
+A0552,Birthday Bags,individual_donor,2025-01,244,205,2872.11,Either
+A0553,Emergency Essentials,individual_donor,2025-11,299,219,12621.69,San Bernardino
+A0554,Holiday Assistance,community_event,2025-08,139,131,4142.88,Riverside
+A0555,Emergency Essentials,individual_donor,2025-01,362,242,10153.58,San Bernardino
+A0556,Holiday Assistance,individual_donor,2025-10,277,274,14737.53,San Bernardino
+A0557,School Clothing,foundation_grant,2025-11,82,71,1143.66,San Bernardino
+A0558,Holiday Assistance,individual_donor,2025-04,276,238,14138.14,Riverside
+A0559,Youth Enrichment,individual_donor,2025-03,220,194,2623.4,Riverside
+A0560,Holiday Assistance,foundation_grant,2025-04,86,81,1459.94,Either
+A0561,Holiday Assistance,corporate_drive,2025-04,105,63,4310.14,San Bernardino
+A0562,Youth Enrichment,foundation_grant,2025-09,295,191,14771.89,San Bernardino
+A0563,Birthday Bags,community_event,2025-06,186,94,4872.22,Either
+A0564,Holiday Assistance,individual_donor,2025-08,61,58,3201.01,Riverside
+A0565,Holiday Assistance,corporate_drive,2025-10,402,282,25499.5,Either
+A0566,School Clothing,individual_donor,2025-01,39,26,2192.61,Either
+A0567,Holiday Assistance,foundation_grant,2025-01,296,294,2875.06,Either
+A0568,Holiday Assistance,community_event,2025-09,287,207,8360.6,San Bernardino
+A0569,School Clothing,corporate_drive,2025-05,270,192,17220.78,Either
+A0570,School Clothing,foundation_grant,2025-01,75,47,4447.33,Either
+A0571,Emergency Essentials,individual_donor,2025-01,193,103,6752.95,San Bernardino
+A0572,School Clothing,corporate_drive,2025-06,86,57,3100.71,Riverside
+A0573,Birthday Bags,individual_donor,2025-09,163,116,10036.94,San Bernardino
+A0574,Youth Enrichment,individual_donor,2025-06,247,195,10102.52,San Bernardino
+A0575,School Clothing,foundation_grant,2025-08,160,135,4161.59,Riverside
+A0576,Youth Enrichment,individual_donor,2025-01,118,63,4982.06,Either
+A0577,Birthday Bags,individual_donor,2025-01,87,67,5240.83,Either
+A0578,School Clothing,individual_donor,2025-08,234,225,8579.02,Either
+A0579,School Clothing,community_event,2025-03,238,173,3888.84,Either
+A0580,Holiday Assistance,individual_donor,2025-01,330,333,8490.37,Either
+A0581,Birthday Bags,individual_donor,2025-12,237,188,3405.31,Either
+A0582,Youth Enrichment,corporate_drive,2025-12,243,195,5205.69,Either
+A0583,Emergency Essentials,corporate_drive,2025-12,314,162,12761.76,San Bernardino
+A0584,School Clothing,corporate_drive,2025-10,24,13,715.4,San Bernardino
+A0585,Youth Enrichment,individual_donor,2025-11,186,124,9464.46,Either
+A0586,Birthday Bags,individual_donor,2025-08,41,37,1940.74,San Bernardino
+A0587,School Clothing,foundation_grant,2025-07,137,90,4051.86,San Bernardino
+A0588,School Clothing,foundation_grant,2025-11,99,90,2864.88,San Bernardino
+A0589,Holiday Assistance,individual_donor,2025-12,221,174,8524.09,Riverside
+A0590,Holiday Assistance,community_event,2025-06,262,187,16345.11,Either
+A0591,School Clothing,foundation_grant,2025-12,96,94,2518.73,San Bernardino
+A0592,Youth Enrichment,community_event,2025-05,415,358,13963.56,Either
+A0593,Emergency Essentials,individual_donor,2025-12,123,93,1731.46,Either
+A0594,Youth Enrichment,corporate_drive,2025-07,116,60,3907.96,Riverside
+A0595,Holiday Assistance,corporate_drive,2025-01,80,47,2745.15,Riverside
+A0596,Emergency Essentials,corporate_drive,2025-01,171,169,8950.12,Either
+A0597,Holiday Assistance,individual_donor,2025-06,184,110,4561.49,San Bernardino
+A0598,School Clothing,community_event,2025-07,163,88,5920.42,Riverside
+A0599,School Clothing,individual_donor,2025-12,375,250,10772.88,Either
+A0600,Emergency Essentials,corporate_drive,2025-04,306,244,11220.1,San Bernardino
+A0601,Emergency Essentials,foundation_grant,2025-09,299,291,3964.64,Riverside
+A0602,Birthday Bags,individual_donor,2025-12,384,380,14439.12,San Bernardino
+A0603,Holiday Assistance,community_event,2025-08,134,133,6625.91,San Bernardino
+A0604,Emergency Essentials,corporate_drive,2025-04,209,145,5111.29,Either
+A0605,Emergency Essentials,foundation_grant,2025-11,334,316,17825.86,Riverside
+A0606,Birthday Bags,individual_donor,2025-10,296,297,12044.12,Riverside
+A0607,School Clothing,corporate_drive,2025-03,90,53,4834.27,San Bernardino
+A0608,School Clothing,individual_donor,2025-04,161,145,4701.25,Either
+A0609,Holiday Assistance,individual_donor,2025-07,277,196,17141.01,Riverside
+A0610,Youth Enrichment,corporate_drive,2025-05,397,388,15975.87,Either
+A0611,Holiday Assistance,individual_donor,2025-12,294,236,13410.61,Either
+A0612,School Clothing,foundation_grant,2025-01,84,81,3439.82,Riverside
+A0613,Birthday Bags,foundation_grant,2025-02,160,113,3011.7,San Bernardino
+A0614,Birthday Bags,individual_donor,2025-08,308,175,11150.1,Riverside
+A0615,School Clothing,community_event,2025-04,345,311,6163.99,Either
+A0616,Emergency Essentials,foundation_grant,2025-02,47,44,1599.46,Either
+A0617,Youth Enrichment,corporate_drive,2025-11,412,327,10126.1,Riverside
+A0618,Holiday Assistance,foundation_grant,2025-07,219,213,2141.94,Either
+A0619,School Clothing,corporate_drive,2025-10,202,202,3048.26,Either
+A0620,Youth Enrichment,corporate_drive,2025-12,53,43,1541.63,San Bernardino
+A0621,Birthday Bags,foundation_grant,2025-06,278,156,10897.01,Either
+A0622,Youth Enrichment,corporate_drive,2025-10,225,168,13842.37,Either
+A0623,Holiday Assistance,community_event,2025-12,380,287,3515.03,Either
+A0624,Birthday Bags,individual_donor,2025-04,25,19,916.23,Riverside
+A0625,Youth Enrichment,corporate_drive,2025-07,69,39,2782.09,Riverside
+A0626,Holiday Assistance,corporate_drive,2025-08,61,61,1518.91,Riverside
+A0627,School Clothing,foundation_grant,2025-06,174,87,11025.21,San Bernardino
+A0628,Holiday Assistance,community_event,2025-04,21,20,369.09,Either
+A0629,School Clothing,individual_donor,2025-04,47,43,1262.15,San Bernardino
+A0630,School Clothing,individual_donor,2025-01,160,101,3031.05,Either
+A0631,Emergency Essentials,corporate_drive,2025-07,108,67,2523.07,Riverside
+A0632,Holiday Assistance,individual_donor,2025-10,240,191,9377.18,San Bernardino
+A0633,Birthday Bags,corporate_drive,2025-10,373,287,6583.14,Either
+A0634,Youth Enrichment,foundation_grant,2025-10,169,166,8381.43,San Bernardino
+A0635,School Clothing,corporate_drive,2025-11,190,98,9024.34,Either
+A0636,Holiday Assistance,individual_donor,2025-04,108,59,3074.19,Riverside
+A0637,School Clothing,individual_donor,2025-01,184,120,10197.98,San Bernardino
+A0638,School Clothing,corporate_drive,2025-03,79,46,3594.51,Either
+A0639,Youth Enrichment,foundation_grant,2025-02,337,328,18740.84,Riverside
+A0640,Holiday Assistance,corporate_drive,2025-11,264,238,7943.75,Either
+A0641,Youth Enrichment,foundation_grant,2025-05,42,25,642.24,San Bernardino
+A0642,Birthday Bags,foundation_grant,2025-07,299,174,19335.54,Either
+A0643,School Clothing,foundation_grant,2025-01,303,303,7676.57,Riverside
+A0644,Birthday Bags,individual_donor,2025-12,98,76,1593.63,Either
+A0645,School Clothing,corporate_drive,2025-02,323,263,12543.45,Either
+A0646,Emergency Essentials,corporate_drive,2025-09,129,74,2413.2,San Bernardino
+A0647,Holiday Assistance,individual_donor,2025-06,197,135,3119.01,San Bernardino
+A0648,Youth Enrichment,corporate_drive,2025-12,344,345,11797.44,Either
+A0649,School Clothing,corporate_drive,2025-06,117,71,1970.97,San Bernardino
+A0650,Holiday Assistance,individual_donor,2025-08,260,139,9555.21,San Bernardino
+A0651,Holiday Assistance,individual_donor,2025-05,301,255,16487.58,San Bernardino
+A0652,Holiday Assistance,individual_donor,2025-12,376,330,15818.01,Riverside
+A0653,Emergency Essentials,individual_donor,2025-10,404,398,6966.39,San Bernardino
+A0654,Holiday Assistance,individual_donor,2025-03,336,246,16235.63,Either
+A0655,Holiday Assistance,community_event,2025-06,168,113,8911.73,Either
+A0656,Holiday Assistance,corporate_drive,2025-08,373,190,5849.45,Riverside
+A0657,Youth Enrichment,foundation_grant,2025-12,26,23,1068.44,Either
+A0658,School Clothing,corporate_drive,2025-05,116,67,4929.67,Riverside
+A0659,Emergency Essentials,foundation_grant,2025-12,28,17,1643.99,San Bernardino
+A0660,Emergency Essentials,community_event,2025-11,63,59,1148.98,Either
+A0661,Holiday Assistance,foundation_grant,2025-11,25,15,900.21,San Bernardino
+A0662,Birthday Bags,foundation_grant,2025-10,288,182,12505.34,San Bernardino
+A0663,Holiday Assistance,community_event,2025-09,155,86,9223.15,Either
+A0664,Emergency Essentials,corporate_drive,2025-09,83,71,1178.13,Either
+A0665,Holiday Assistance,individual_donor,2025-05,268,231,2633.33,San Bernardino
+A0666,Youth Enrichment,foundation_grant,2025-07,409,331,4402.83,Either
+A0667,School Clothing,community_event,2025-08,388,389,21334.66,San Bernardino
+A0668,School Clothing,individual_donor,2025-03,331,174,18914.74,Either
+A0669,Holiday Assistance,foundation_grant,2025-12,50,37,1450.01,San Bernardino
+A0670,Holiday Assistance,individual_donor,2025-10,100,63,5330.32,San Bernardino
+A0671,School Clothing,foundation_grant,2025-06,110,97,5221.17,San Bernardino
+A0672,Emergency Essentials,corporate_drive,2025-04,417,219,15619.61,Either
+A0673,Youth Enrichment,individual_donor,2025-11,311,202,9244.56,Either
+A0674,Holiday Assistance,corporate_drive,2025-02,337,182,5648.0,Riverside
+A0675,Birthday Bags,individual_donor,2025-01,414,348,21504.69,San Bernardino
+A0676,Youth Enrichment,foundation_grant,2025-10,304,226,11148.97,Riverside
+A0677,Emergency Essentials,corporate_drive,2025-08,191,168,2046.4,Either
+A0678,School Clothing,community_event,2025-03,165,163,3383.0,San Bernardino
+A0679,Holiday Assistance,individual_donor,2025-07,412,262,14711.21,Riverside
+A0680,School Clothing,individual_donor,2025-01,301,161,10336.94,San Bernardino
+A0681,Holiday Assistance,individual_donor,2025-02,72,39,772.78,Either
+A0682,School Clothing,foundation_grant,2025-06,182,116,10433.88,Either
+A0683,Holiday Assistance,individual_donor,2025-06,76,38,2875.92,San Bernardino
+A0684,Emergency Essentials,individual_donor,2025-03,225,162,4841.61,Either
+A0685,School Clothing,community_event,2025-09,374,281,13212.8,Either
+A0686,Youth Enrichment,corporate_drive,2025-01,384,268,12042.74,Riverside
+A0687,Holiday Assistance,individual_donor,2025-10,78,69,4291.16,San Bernardino
+A0688,Birthday Bags,corporate_drive,2025-01,42,34,1202.42,San Bernardino
+A0689,Emergency Essentials,foundation_grant,2025-03,44,37,837.65,San Bernardino
+A0690,Emergency Essentials,individual_donor,2025-06,19,17,969.2,San Bernardino
+A0691,Emergency Essentials,individual_donor,2025-09,287,225,2906.73,Riverside
+A0692,Holiday Assistance,individual_donor,2025-02,322,200,20839.42,Riverside
+A0693,School Clothing,community_event,2025-10,88,82,4808.2,Either
+A0694,Holiday Assistance,foundation_grant,2025-09,317,204,16247.1,Either
+A0695,Holiday Assistance,corporate_drive,2025-03,374,188,22590.42,Riverside
+A0696,Holiday Assistance,individual_donor,2025-07,216,195,9565.57,Either
+A0697,Emergency Essentials,community_event,2025-05,234,140,3555.72,Riverside
+A0698,Holiday Assistance,individual_donor,2025-01,312,256,4342.01,Riverside
+A0699,Youth Enrichment,community_event,2025-02,406,272,4906.41,San Bernardino
+A0700,Emergency Essentials,foundation_grant,2025-02,165,150,8690.07,Riverside
+A0701,Holiday Assistance,individual_donor,2025-01,55,42,864.59,Riverside
+A0702,School Clothing,individual_donor,2025-06,400,316,13718.25,Either
+A0703,Youth Enrichment,foundation_grant,2025-01,307,178,8317.57,San Bernardino
+A0704,Birthday Bags,corporate_drive,2025-04,389,387,16097.02,Either
+A0705,Holiday Assistance,community_event,2025-01,346,208,3842.06,San Bernardino
+A0706,Youth Enrichment,individual_donor,2025-04,193,109,10500.46,San Bernardino
+A0707,Youth Enrichment,individual_donor,2025-06,176,142,5503.8,Either
+A0708,School Clothing,individual_donor,2025-07,238,233,3554.38,Riverside
+A0709,Emergency Essentials,corporate_drive,2025-12,95,73,4392.3,Either
+A0710,School Clothing,foundation_grant,2025-04,69,58,1180.33,Either
+A0711,Birthday Bags,individual_donor,2025-12,249,216,5114.87,Either
+A0712,Holiday Assistance,individual_donor,2025-10,240,239,8727.85,Either
+A0713,Holiday Assistance,foundation_grant,2025-11,418,339,19524.3,Either
+A0714,Youth Enrichment,corporate_drive,2025-11,103,76,5715.69,Either
+A0715,Birthday Bags,individual_donor,2025-07,34,25,1214.72,Riverside
+A0716,School Clothing,individual_donor,2025-01,288,198,14121.58,Either
+A0717,Youth Enrichment,foundation_grant,2025-09,139,134,4164.14,Either
+A0718,Youth Enrichment,foundation_grant,2025-04,33,29,648.51,San Bernardino
+A0719,Youth Enrichment,individual_donor,2025-08,306,186,6904.16,San Bernardino
+A0720,Birthday Bags,individual_donor,2025-12,383,215,19980.66,San Bernardino
